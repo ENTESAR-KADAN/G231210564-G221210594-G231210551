@@ -1,0 +1,3027 @@
+[t=0ms] Config: configs/deney5.cfg, sure=60 sn
+[t=1ms] Deadlock izleme thread'i basladi (kontrol araligi=100ms)
+[t=1ms] Uretici P1 basladi (aralik=100ms)
+[t=1ms] P1, A kilidini aldi
+[t=1ms] P1 -> A tamponuna oge uretildi (deger=1, dolu=1/5)
+[t=1ms] P1, A kilidini birakti
+[t=1ms] Uretici P2 basladi (aralik=100ms)
+[t=2ms] P2, A kilidini aldi
+[t=2ms] P2 -> A tamponuna oge uretildi (deger=2, dolu=2/5)
+[t=2ms] P2, A kilidini birakti
+[t=2ms] Donusturucu C2 basladi (A -> C2 -> B, sure=10ms)
+[t=2ms] Donusturucu C3 basladi (B -> C3 -> A, sure=10ms)
+[t=2ms] C3, B kilidini aldi
+[t=2ms] Donusturucu C1 basladi (A -> C1 -> B, sure=10ms)
+[t=2ms] Donusturucu C4 basladi (B -> C4 -> A, sure=10ms)
+[t=2ms] C4, B kilidini aldi
+[t=2ms] Donusturucu C5 basladi (B -> C5 -> A, sure=10ms)
+[t=3ms] Donusturucu C7 basladi (B -> C7 -> A, sure=10ms)
+[t=2ms] Donusturucu C6 basladi (B -> C6 -> A, sure=10ms)
+[t=3ms] C5, B kilidini aldi
+[t=3ms] Donusturucu C8 basladi (B -> C8 -> A, sure=10ms)
+[t=3ms] C8, B kilidini aldi
+[t=3ms] Tuketici C9 basladi (girdi=A, sure=10ms)
+[t=3ms] Tuketici C10 basladi (girdi=A, sure=10ms)
+[t=2ms] C2, A kilidini aldi
+[t=4ms] C2 <- A tamponundan tuketti (deger=1, dolu=1/5)
+[t=4ms] C2, A kilidini birakti
+[t=4ms] C2, B kilidini aldi
+[t=4ms] C2 -> B tamponuna uretti (deger=1, dolu=1/5)
+[t=4ms] C2, B kilidini birakti
+[t=4ms] C3 <- B tamponundan tuketti (deger=1, dolu=0/5)
+[t=4ms] C3, B kilidini birakti
+[t=4ms] C3, A kilidini aldi
+[t=4ms] C3 -> A tamponuna uretti (deger=1, dolu=2/5)
+[t=4ms] C3, A kilidini birakti
+[t=4ms] C7, B kilidini aldi
+[t=4ms] C6, B kilidini aldi
+[t=5ms] C1, A kilidini aldi
+[t=5ms] C1 <- A tamponundan tuketti (deger=2, dolu=1/5)
+[t=5ms] C1, A kilidini birakti
+[t=5ms] C1, B kilidini aldi
+[t=5ms] C1 -> B tamponuna uretti (deger=2, dolu=1/5)
+[t=5ms] C1, B kilidini birakti
+[t=5ms] C10, A kilidini aldi
+[t=5ms] C10 <- A tamponundan oge tuketildi (deger=1, dolu=0/5)
+[t=5ms] C10, A kilidini birakti
+[t=5ms] C4 <- B tamponundan tuketti (deger=2, dolu=0/5)
+[t=5ms] C4, B kilidini birakti
+[t=5ms] C4, A kilidini aldi
+[t=5ms] C4 -> A tamponuna uretti (deger=2, dolu=1/5)
+[t=5ms] C4, A kilidini birakti
+[t=7ms] C9, A kilidini aldi
+[t=7ms] C9 <- A tamponundan oge tuketildi (deger=2, dolu=0/5)
+[t=7ms] C9, A kilidini birakti
+[t=14ms] C2, A kilidini aldi
+[t=14ms] C3, B kilidini aldi
+[t=15ms] C1, A kilidini aldi
+[t=15ms] C10, A kilidini aldi
+[t=16ms] C4, B kilidini aldi
+[t=17ms] C9, A kilidini aldi
+[t=102ms] P1, A kilidini aldi
+[t=102ms] P1 -> A tamponuna oge uretildi (deger=3, dolu=1/5)
+[t=102ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=102ms] P1, A kilidini birakti
+[t=102ms] C2 <- A tamponundan tuketti (deger=3, dolu=0/5)
+[t=102ms] C2, A kilidini birakti
+[t=102ms] C2, B kilidini aldi
+[t=102ms] C2 -> B tamponuna uretti (deger=3, dolu=1/5)
+[t=102ms] P2, A kilidini aldi
+[t=103ms] P2 -> A tamponuna oge uretildi (deger=4, dolu=1/5)
+[t=103ms] P2, A kilidini birakti
+[t=102ms] C2, B kilidini birakti
+[t=103ms] C1 <- A tamponundan tuketti (deger=4, dolu=0/5)
+[t=103ms] C1, A kilidini birakti
+[t=103ms] C1, B kilidini aldi
+[t=104ms] C1 -> B tamponuna uretti (deger=4, dolu=2/5)
+[t=104ms] C1, B kilidini birakti
+[t=104ms] C5 <- B tamponundan tuketti (deger=3, dolu=1/5)
+[t=104ms] C5, B kilidini birakti
+[t=104ms] C5, A kilidini aldi
+[t=104ms] C5 -> A tamponuna uretti (deger=3, dolu=1/5)
+[t=104ms] C8 <- B tamponundan tuketti (deger=4, dolu=0/5)
+[t=105ms] C8, B kilidini birakti
+[t=105ms] C5, A kilidini birakti
+[t=106ms] C10 <- A tamponundan oge tuketildi (deger=3, dolu=0/5)
+[t=106ms] C10, A kilidini birakti
+[t=106ms] C8, A kilidini aldi
+[t=107ms] C8 -> A tamponuna uretti (deger=4, dolu=1/5)
+[t=107ms] C8, A kilidini birakti
+[t=107ms] C9 <- A tamponundan oge tuketildi (deger=4, dolu=0/5)
+[t=107ms] C9, A kilidini birakti
+[t=114ms] C2, A kilidini aldi
+[t=114ms] C1, A kilidini aldi
+[t=116ms] C5, B kilidini aldi
+[t=116ms] C10, A kilidini aldi
+[t=117ms] C8, B kilidini aldi
+[t=117ms] C9, A kilidini aldi
+[t=202ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=202ms] P1, A kilidini aldi
+[t=205ms] P1 -> A tamponuna oge uretildi (deger=5, dolu=1/5)
+[t=205ms] P1, A kilidini birakti
+[t=205ms] C2 <- A tamponundan tuketti (deger=5, dolu=0/5)
+[t=206ms] C2, A kilidini birakti
+[t=206ms] C2, B kilidini aldi
+[t=206ms] C2 -> B tamponuna uretti (deger=5, dolu=1/5)
+[t=206ms] C2, B kilidini birakti
+[t=206ms] C3 <- B tamponundan tuketti (deger=5, dolu=0/5)
+[t=206ms] C3, B kilidini birakti
+[t=206ms] P2, A kilidini aldi
+[t=207ms] P2 -> A tamponuna oge uretildi (deger=6, dolu=1/5)
+[t=207ms] P2, A kilidini birakti
+[t=207ms] C1 <- A tamponundan tuketti (deger=6, dolu=0/5)
+[t=207ms] C1, A kilidini birakti
+[t=207ms] C1, B kilidini aldi
+[t=207ms] C1 -> B tamponuna uretti (deger=6, dolu=1/5)
+[t=207ms] C1, B kilidini birakti
+[t=208ms] C4 <- B tamponundan tuketti (deger=6, dolu=0/5)
+[t=208ms] C4, B kilidini birakti
+[t=208ms] C3, A kilidini aldi
+[t=208ms] C3 -> A tamponuna uretti (deger=5, dolu=1/5)
+[t=209ms] C3, A kilidini birakti
+[t=209ms] C10 <- A tamponundan oge tuketildi (deger=5, dolu=0/5)
+[t=209ms] C10, A kilidini birakti
+[t=209ms] C4, A kilidini aldi
+[t=210ms] C4 -> A tamponuna uretti (deger=6, dolu=1/5)
+[t=210ms] C4, A kilidini birakti
+[t=210ms] C9 <- A tamponundan oge tuketildi (deger=6, dolu=0/5)
+[t=210ms] C9, A kilidini birakti
+[t=216ms] C2, A kilidini aldi
+[t=218ms] C1, A kilidini aldi
+[t=219ms] C3, B kilidini aldi
+[t=219ms] C10, A kilidini aldi
+[t=220ms] C4, B kilidini aldi
+[t=220ms] C9, A kilidini aldi
+[t=303ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=305ms] P1, A kilidini aldi
+[t=306ms] P1 -> A tamponuna oge uretildi (deger=7, dolu=1/5)
+[t=306ms] P1, A kilidini birakti
+[t=306ms] C2 <- A tamponundan tuketti (deger=7, dolu=0/5)
+[t=306ms] C2, A kilidini birakti
+[t=306ms] C2, B kilidini aldi
+[t=306ms] C2 -> B tamponuna uretti (deger=7, dolu=1/5)
+[t=306ms] C2, B kilidini birakti
+[t=307ms] C5 <- B tamponundan tuketti (deger=7, dolu=0/5)
+[t=307ms] C5, B kilidini birakti
+[t=307ms] C5, A kilidini aldi
+[t=307ms] C5 -> A tamponuna uretti (deger=7, dolu=1/5)
+[t=307ms] C5, A kilidini birakti
+[t=307ms] C1 <- A tamponundan tuketti (deger=7, dolu=0/5)
+[t=307ms] C1, A kilidini birakti
+[t=307ms] C1, B kilidini aldi
+[t=308ms] C1 -> B tamponuna uretti (deger=7, dolu=1/5)
+[t=307ms] P2, A kilidini aldi
+[t=308ms] P2 -> A tamponuna oge uretildi (deger=8, dolu=1/5)
+[t=308ms] C1, B kilidini birakti
+[t=308ms] P2, A kilidini birakti
+[t=309ms] C8 <- B tamponundan tuketti (deger=7, dolu=0/5)
+[t=309ms] C8, B kilidini birakti
+[t=309ms] C10 <- A tamponundan oge tuketildi (deger=8, dolu=0/5)
+[t=309ms] C10, A kilidini birakti
+[t=310ms] C8, A kilidini aldi
+[t=311ms] C8 -> A tamponuna uretti (deger=7, dolu=1/5)
+[t=311ms] C8, A kilidini birakti
+[t=311ms] C9 <- A tamponundan oge tuketildi (deger=7, dolu=0/5)
+[t=311ms] C9, A kilidini birakti
+[t=317ms] C2, A kilidini aldi
+[t=317ms] C5, B kilidini aldi
+[t=319ms] C1, A kilidini aldi
+[t=320ms] C10, A kilidini aldi
+[t=321ms] C8, B kilidini aldi
+[t=322ms] C9, A kilidini aldi
+[t=403ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=406ms] P1, A kilidini aldi
+[t=406ms] P1 -> A tamponuna oge uretildi (deger=9, dolu=1/5)
+[t=406ms] P1, A kilidini birakti
+[t=407ms] C2 <- A tamponundan tuketti (deger=9, dolu=0/5)
+[t=407ms] C2, A kilidini birakti
+[t=407ms] C2, B kilidini aldi
+[t=407ms] C2 -> B tamponuna uretti (deger=9, dolu=1/5)
+[t=407ms] C2, B kilidini birakti
+[t=407ms] C3 <- B tamponundan tuketti (deger=9, dolu=0/5)
+[t=407ms] C3, B kilidini birakti
+[t=407ms] C3, A kilidini aldi
+[t=407ms] C3 -> A tamponuna uretti (deger=9, dolu=1/5)
+[t=407ms] C3, A kilidini birakti
+[t=408ms] C1 <- A tamponundan tuketti (deger=9, dolu=0/5)
+[t=408ms] C1, A kilidini birakti
+[t=408ms] C1, B kilidini aldi
+[t=408ms] C1 -> B tamponuna uretti (deger=9, dolu=1/5)
+[t=408ms] C1, B kilidini birakti
+[t=408ms] C4 <- B tamponundan tuketti (deger=9, dolu=0/5)
+[t=409ms] C4, B kilidini birakti
+[t=409ms] C4, A kilidini aldi
+[t=409ms] C4 -> A tamponuna uretti (deger=9, dolu=1/5)
+[t=409ms] C4, A kilidini birakti
+[t=409ms] P2, A kilidini aldi
+[t=412ms] P2 -> A tamponuna oge uretildi (deger=10, dolu=2/5)
+[t=412ms] P2, A kilidini birakti
+[t=412ms] C9 <- A tamponundan oge tuketildi (deger=9, dolu=1/5)
+[t=412ms] C9, A kilidini birakti
+[t=412ms] C10 <- A tamponundan oge tuketildi (deger=10, dolu=0/5)
+[t=413ms] C10, A kilidini birakti
+[t=417ms] C2, A kilidini aldi
+[t=418ms] C3, B kilidini aldi
+[t=419ms] C1, A kilidini aldi
+[t=419ms] C4, B kilidini aldi
+[t=423ms] C9, A kilidini aldi
+[t=423ms] C10, A kilidini aldi
+[t=504ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=507ms] P1, A kilidini aldi
+[t=507ms] P1 -> A tamponuna oge uretildi (deger=11, dolu=1/5)
+[t=507ms] P1, A kilidini birakti
+[t=507ms] C2 <- A tamponundan tuketti (deger=11, dolu=0/5)
+[t=507ms] C2, A kilidini birakti
+[t=507ms] C2, B kilidini aldi
+[t=507ms] C2 -> B tamponuna uretti (deger=11, dolu=1/5)
+[t=508ms] C2, B kilidini birakti
+[t=508ms] C5 <- B tamponundan tuketti (deger=11, dolu=0/5)
+[t=508ms] C5, B kilidini birakti
+[t=508ms] C5, A kilidini aldi
+[t=508ms] C5 -> A tamponuna uretti (deger=11, dolu=1/5)
+[t=508ms] C5, A kilidini birakti
+[t=508ms] C1 <- A tamponundan tuketti (deger=11, dolu=0/5)
+[t=509ms] C1, A kilidini birakti
+[t=509ms] C1, B kilidini aldi
+[t=509ms] C1 -> B tamponuna uretti (deger=11, dolu=1/5)
+[t=509ms] C1, B kilidini birakti
+[t=509ms] C8 <- B tamponundan tuketti (deger=11, dolu=0/5)
+[t=509ms] C8, B kilidini birakti
+[t=509ms] C8, A kilidini aldi
+[t=509ms] C8 -> A tamponuna uretti (deger=11, dolu=1/5)
+[t=510ms] C8, A kilidini birakti
+[t=510ms] C9 <- A tamponundan oge tuketildi (deger=11, dolu=0/5)
+[t=510ms] C9, A kilidini birakti
+[t=513ms] P2, A kilidini aldi
+[t=513ms] P2 -> A tamponuna oge uretildi (deger=12, dolu=1/5)
+[t=513ms] P2, A kilidini birakti
+[t=513ms] C10 <- A tamponundan oge tuketildi (deger=12, dolu=0/5)
+[t=513ms] C10, A kilidini birakti
+[t=518ms] C2, A kilidini aldi
+[t=519ms] C5, B kilidini aldi
+[t=519ms] C1, A kilidini aldi
+[t=520ms] C8, B kilidini aldi
+[t=521ms] C9, A kilidini aldi
+[t=523ms] C10, A kilidini aldi
+[t=604ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=608ms] P1, A kilidini aldi
+[t=608ms] P1 -> A tamponuna oge uretildi (deger=13, dolu=1/5)
+[t=608ms] P1, A kilidini birakti
+[t=608ms] C2 <- A tamponundan tuketti (deger=13, dolu=0/5)
+[t=608ms] C2, A kilidini birakti
+[t=608ms] C2, B kilidini aldi
+[t=608ms] C2 -> B tamponuna uretti (deger=13, dolu=1/5)
+[t=608ms] C2, B kilidini birakti
+[t=608ms] C3 <- B tamponundan tuketti (deger=13, dolu=0/5)
+[t=609ms] C3, B kilidini birakti
+[t=609ms] C3, A kilidini aldi
+[t=609ms] C3 -> A tamponuna uretti (deger=13, dolu=1/5)
+[t=609ms] C3, A kilidini birakti
+[t=609ms] C1 <- A tamponundan tuketti (deger=13, dolu=0/5)
+[t=609ms] C1, A kilidini birakti
+[t=609ms] C1, B kilidini aldi
+[t=609ms] C1 -> B tamponuna uretti (deger=13, dolu=1/5)
+[t=610ms] C1, B kilidini birakti
+[t=610ms] C4 <- B tamponundan tuketti (deger=13, dolu=0/5)
+[t=610ms] C4, B kilidini birakti
+[t=610ms] C4, A kilidini aldi
+[t=610ms] C4 -> A tamponuna uretti (deger=13, dolu=1/5)
+[t=611ms] C4, A kilidini birakti
+[t=611ms] C9 <- A tamponundan oge tuketildi (deger=13, dolu=0/5)
+[t=611ms] C9, A kilidini birakti
+[t=613ms] P2, A kilidini aldi
+[t=613ms] P2 -> A tamponuna oge uretildi (deger=14, dolu=1/5)
+[t=613ms] P2, A kilidini birakti
+[t=614ms] C10 <- A tamponundan oge tuketildi (deger=14, dolu=0/5)
+[t=614ms] C10, A kilidini birakti
+[t=619ms] C2, A kilidini aldi
+[t=619ms] C3, B kilidini aldi
+[t=620ms] C1, A kilidini aldi
+[t=621ms] C4, B kilidini aldi
+[t=621ms] C9, A kilidini aldi
+[t=624ms] C10, A kilidini aldi
+[t=705ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=708ms] P1, A kilidini aldi
+[t=708ms] P1 -> A tamponuna oge uretildi (deger=15, dolu=1/5)
+[t=708ms] P1, A kilidini birakti
+[t=709ms] C2 <- A tamponundan tuketti (deger=15, dolu=0/5)
+[t=709ms] C2, A kilidini birakti
+[t=709ms] C2, B kilidini aldi
+[t=709ms] C2 -> B tamponuna uretti (deger=15, dolu=1/5)
+[t=709ms] C2, B kilidini birakti
+[t=709ms] C5 <- B tamponundan tuketti (deger=15, dolu=0/5)
+[t=712ms] C5, B kilidini birakti
+[t=712ms] C5, A kilidini aldi
+[t=712ms] C5 -> A tamponuna uretti (deger=15, dolu=1/5)
+[t=712ms] C5, A kilidini birakti
+[t=712ms] C1 <- A tamponundan tuketti (deger=15, dolu=0/5)
+[t=712ms] C1, A kilidini birakti
+[t=712ms] C1, B kilidini aldi
+[t=712ms] C1 -> B tamponuna uretti (deger=15, dolu=1/5)
+[t=712ms] C1, B kilidini birakti
+[t=713ms] C8 <- B tamponundan tuketti (deger=15, dolu=0/5)
+[t=713ms] C8, B kilidini birakti
+[t=713ms] C8, A kilidini aldi
+[t=713ms] C8 -> A tamponuna uretti (deger=15, dolu=1/5)
+[t=713ms] C8, A kilidini birakti
+[t=713ms] C9 <- A tamponundan oge tuketildi (deger=15, dolu=0/5)
+[t=714ms] C9, A kilidini birakti
+[t=714ms] P2, A kilidini aldi
+[t=714ms] P2 -> A tamponuna oge uretildi (deger=16, dolu=1/5)
+[t=714ms] P2, A kilidini birakti
+[t=714ms] C10 <- A tamponundan oge tuketildi (deger=16, dolu=0/5)
+[t=715ms] C10, A kilidini birakti
+[t=720ms] C2, A kilidini aldi
+[t=722ms] C5, B kilidini aldi
+[t=723ms] C1, A kilidini aldi
+[t=724ms] C8, B kilidini aldi
+[t=724ms] C9, A kilidini aldi
+[t=725ms] C10, A kilidini aldi
+[t=805ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=809ms] P1, A kilidini aldi
+[t=809ms] P1 -> A tamponuna oge uretildi (deger=17, dolu=1/5)
+[t=809ms] P1, A kilidini birakti
+[t=809ms] C2 <- A tamponundan tuketti (deger=17, dolu=0/5)
+[t=809ms] C2, A kilidini birakti
+[t=810ms] C2, B kilidini aldi
+[t=810ms] C2 -> B tamponuna uretti (deger=17, dolu=1/5)
+[t=810ms] C2, B kilidini birakti
+[t=810ms] C3 <- B tamponundan tuketti (deger=17, dolu=0/5)
+[t=810ms] C3, B kilidini birakti
+[t=810ms] C3, A kilidini aldi
+[t=810ms] C3 -> A tamponuna uretti (deger=17, dolu=1/5)
+[t=810ms] C3, A kilidini birakti
+[t=810ms] C1 <- A tamponundan tuketti (deger=17, dolu=0/5)
+[t=810ms] C1, A kilidini birakti
+[t=810ms] C1, B kilidini aldi
+[t=811ms] C1 -> B tamponuna uretti (deger=17, dolu=1/5)
+[t=811ms] C1, B kilidini birakti
+[t=811ms] C4 <- B tamponundan tuketti (deger=17, dolu=0/5)
+[t=811ms] C4, B kilidini birakti
+[t=811ms] C4, A kilidini aldi
+[t=811ms] C4 -> A tamponuna uretti (deger=17, dolu=1/5)
+[t=811ms] C4, A kilidini birakti
+[t=812ms] C9 <- A tamponundan oge tuketildi (deger=17, dolu=0/5)
+[t=812ms] C9, A kilidini birakti
+[t=815ms] P2, A kilidini aldi
+[t=815ms] P2 -> A tamponuna oge uretildi (deger=18, dolu=1/5)
+[t=815ms] P2, A kilidini birakti
+[t=815ms] C10 <- A tamponundan oge tuketildi (deger=18, dolu=0/5)
+[t=815ms] C10, A kilidini birakti
+[t=820ms] C2, A kilidini aldi
+[t=820ms] C3, B kilidini aldi
+[t=821ms] C1, A kilidini aldi
+[t=822ms] C4, B kilidini aldi
+[t=822ms] C9, A kilidini aldi
+[t=826ms] C10, A kilidini aldi
+[t=906ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=909ms] P1, A kilidini aldi
+[t=910ms] P1 -> A tamponuna oge uretildi (deger=19, dolu=1/5)
+[t=910ms] P1, A kilidini birakti
+[t=910ms] C2 <- A tamponundan tuketti (deger=19, dolu=0/5)
+[t=910ms] C2, A kilidini birakti
+[t=910ms] C2, B kilidini aldi
+[t=910ms] C2 -> B tamponuna uretti (deger=19, dolu=1/5)
+[t=910ms] C2, B kilidini birakti
+[t=911ms] C5 <- B tamponundan tuketti (deger=19, dolu=0/5)
+[t=911ms] C5, B kilidini birakti
+[t=911ms] C5, A kilidini aldi
+[t=911ms] C5 -> A tamponuna uretti (deger=19, dolu=1/5)
+[t=911ms] C5, A kilidini birakti
+[t=911ms] C1 <- A tamponundan tuketti (deger=19, dolu=0/5)
+[t=912ms] C1, A kilidini birakti
+[t=912ms] C1, B kilidini aldi
+[t=912ms] C1 -> B tamponuna uretti (deger=19, dolu=1/5)
+[t=912ms] C1, B kilidini birakti
+[t=912ms] C8 <- B tamponundan tuketti (deger=19, dolu=0/5)
+[t=912ms] C8, B kilidini birakti
+[t=912ms] C8, A kilidini aldi
+[t=912ms] C8 -> A tamponuna uretti (deger=19, dolu=1/5)
+[t=912ms] C8, A kilidini birakti
+[t=913ms] C9 <- A tamponundan oge tuketildi (deger=19, dolu=0/5)
+[t=913ms] C9, A kilidini birakti
+[t=915ms] P2, A kilidini aldi
+[t=915ms] P2 -> A tamponuna oge uretildi (deger=20, dolu=1/5)
+[t=915ms] P2, A kilidini birakti
+[t=916ms] C10 <- A tamponundan oge tuketildi (deger=20, dolu=0/5)
+[t=916ms] C10, A kilidini birakti
+[t=921ms] C2, A kilidini aldi
+[t=922ms] C5, B kilidini aldi
+[t=924ms] C9, A kilidini aldi
+[t=925ms] C1, A kilidini aldi
+[t=925ms] C8, B kilidini aldi
+[t=926ms] C10, A kilidini aldi
+[t=1007ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=1007ms] [BLOKE UYARISI] C6, B kaynagi icin 1003 ms'dir bekliyor
+[t=1007ms] [BLOKE UYARISI] C7, B kaynagi icin 1003 ms'dir bekliyor
+[t=1010ms] P1, A kilidini aldi
+[t=1010ms] P1 -> A tamponuna oge uretildi (deger=21, dolu=1/5)
+[t=1011ms] P1, A kilidini birakti
+[t=1011ms] C2 <- A tamponundan tuketti (deger=21, dolu=0/5)
+[t=1011ms] C2, A kilidini birakti
+[t=1011ms] C2, B kilidini aldi
+[t=1011ms] C2 -> B tamponuna uretti (deger=21, dolu=1/5)
+[t=1011ms] C2, B kilidini birakti
+[t=1012ms] C3 <- B tamponundan tuketti (deger=21, dolu=0/5)
+[t=1012ms] C3, B kilidini birakti
+[t=1012ms] C3, A kilidini aldi
+[t=1012ms] C3 -> A tamponuna uretti (deger=21, dolu=1/5)
+[t=1012ms] C3, A kilidini birakti
+[t=1012ms] C9 <- A tamponundan oge tuketildi (deger=21, dolu=0/5)
+[t=1012ms] C9, A kilidini birakti
+[t=1016ms] P2, A kilidini aldi
+[t=1016ms] P2 -> A tamponuna oge uretildi (deger=22, dolu=1/5)
+[t=1016ms] P2, A kilidini birakti
+[t=1016ms] C1 <- A tamponundan tuketti (deger=22, dolu=0/5)
+[t=1017ms] C1, A kilidini birakti
+[t=1017ms] C1, B kilidini aldi
+[t=1017ms] C1 -> B tamponuna uretti (deger=22, dolu=1/5)
+[t=1017ms] C1, B kilidini birakti
+[t=1017ms] C4 <- B tamponundan tuketti (deger=22, dolu=0/5)
+[t=1017ms] C4, B kilidini birakti
+[t=1017ms] C4, A kilidini aldi
+[t=1017ms] C4 -> A tamponuna uretti (deger=22, dolu=1/5)
+[t=1018ms] C4, A kilidini birakti
+[t=1018ms] C10 <- A tamponundan oge tuketildi (deger=22, dolu=0/5)
+[t=1018ms] C10, A kilidini birakti
+[t=1022ms] C2, A kilidini aldi
+[t=1022ms] C3, B kilidini aldi
+[t=1023ms] C9, A kilidini aldi
+[t=1027ms] C1, A kilidini aldi
+[t=1028ms] C4, B kilidini aldi
+[t=1029ms] C10, A kilidini aldi
+[t=1107ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=1111ms] P1, A kilidini aldi
+[t=1111ms] P1 -> A tamponuna oge uretildi (deger=23, dolu=1/5)
+[t=1111ms] P1, A kilidini birakti
+[t=1111ms] C2 <- A tamponundan tuketti (deger=23, dolu=0/5)
+[t=1111ms] C2, A kilidini birakti
+[t=1112ms] C2, B kilidini aldi
+[t=1112ms] C2 -> B tamponuna uretti (deger=23, dolu=1/5)
+[t=1112ms] C2, B kilidini birakti
+[t=1112ms] C5 <- B tamponundan tuketti (deger=23, dolu=0/5)
+[t=1112ms] C5, B kilidini birakti
+[t=1112ms] C5, A kilidini aldi
+[t=1112ms] C5 -> A tamponuna uretti (deger=23, dolu=1/5)
+[t=1112ms] C5, A kilidini birakti
+[t=1113ms] C9 <- A tamponundan oge tuketildi (deger=23, dolu=0/5)
+[t=1113ms] C9, A kilidini birakti
+[t=1117ms] P2, A kilidini aldi
+[t=1117ms] P2 -> A tamponuna oge uretildi (deger=24, dolu=1/5)
+[t=1117ms] P2, A kilidini birakti
+[t=1117ms] C1 <- A tamponundan tuketti (deger=24, dolu=0/5)
+[t=1117ms] C1, A kilidini birakti
+[t=1117ms] C1, B kilidini aldi
+[t=1117ms] C1 -> B tamponuna uretti (deger=24, dolu=1/5)
+[t=1118ms] C1, B kilidini birakti
+[t=1118ms] C8 <- B tamponundan tuketti (deger=24, dolu=0/5)
+[t=1118ms] C8, B kilidini birakti
+[t=1118ms] C8, A kilidini aldi
+[t=1118ms] C8 -> A tamponuna uretti (deger=24, dolu=1/5)
+[t=1118ms] C8, A kilidini birakti
+[t=1118ms] C10 <- A tamponundan oge tuketildi (deger=24, dolu=0/5)
+[t=1118ms] C10, A kilidini birakti
+[t=1122ms] C2, A kilidini aldi
+[t=1123ms] C5, B kilidini aldi
+[t=1123ms] C9, A kilidini aldi
+[t=1128ms] C1, A kilidini aldi
+[t=1128ms] C8, B kilidini aldi
+[t=1129ms] C10, A kilidini aldi
+[t=1208ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=1212ms] P1, A kilidini aldi
+[t=1212ms] P1 -> A tamponuna oge uretildi (deger=25, dolu=1/5)
+[t=1212ms] P1, A kilidini birakti
+[t=1212ms] C2 <- A tamponundan tuketti (deger=25, dolu=0/5)
+[t=1212ms] C2, A kilidini birakti
+[t=1212ms] C2, B kilidini aldi
+[t=1212ms] C2 -> B tamponuna uretti (deger=25, dolu=1/5)
+[t=1213ms] C2, B kilidini birakti
+[t=1213ms] C3 <- B tamponundan tuketti (deger=25, dolu=0/5)
+[t=1213ms] C3, B kilidini birakti
+[t=1213ms] C3, A kilidini aldi
+[t=1213ms] C3 -> A tamponuna uretti (deger=25, dolu=1/5)
+[t=1216ms] C3, A kilidini birakti
+[t=1216ms] C9 <- A tamponundan oge tuketildi (deger=25, dolu=0/5)
+[t=1216ms] C9, A kilidini birakti
+[t=1217ms] P2, A kilidini aldi
+[t=1217ms] P2 -> A tamponuna oge uretildi (deger=26, dolu=1/5)
+[t=1217ms] P2, A kilidini birakti
+[t=1218ms] C1 <- A tamponundan tuketti (deger=26, dolu=0/5)
+[t=1218ms] C1, A kilidini birakti
+[t=1218ms] C1, B kilidini aldi
+[t=1218ms] C1 -> B tamponuna uretti (deger=26, dolu=1/5)
+[t=1218ms] C1, B kilidini birakti
+[t=1218ms] C4 <- B tamponundan tuketti (deger=26, dolu=0/5)
+[t=1218ms] C4, B kilidini birakti
+[t=1218ms] C4, A kilidini aldi
+[t=1218ms] C4 -> A tamponuna uretti (deger=26, dolu=1/5)
+[t=1219ms] C4, A kilidini birakti
+[t=1219ms] C10 <- A tamponundan oge tuketildi (deger=26, dolu=0/5)
+[t=1219ms] C10, A kilidini birakti
+[t=1223ms] C2, A kilidini aldi
+[t=1226ms] C3, B kilidini aldi
+[t=1227ms] C9, A kilidini aldi
+[t=1228ms] C1, A kilidini aldi
+[t=1229ms] C4, B kilidini aldi
+[t=1230ms] C10, A kilidini aldi
+[t=1308ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=1312ms] P1, A kilidini aldi
+[t=1312ms] P1 -> A tamponuna oge uretildi (deger=27, dolu=1/5)
+[t=1312ms] P1, A kilidini birakti
+[t=1313ms] C2 <- A tamponundan tuketti (deger=27, dolu=0/5)
+[t=1313ms] C2, A kilidini birakti
+[t=1313ms] C2, B kilidini aldi
+[t=1313ms] C2 -> B tamponuna uretti (deger=27, dolu=1/5)
+[t=1313ms] C2, B kilidini birakti
+[t=1313ms] C5 <- B tamponundan tuketti (deger=27, dolu=0/5)
+[t=1313ms] C5, B kilidini birakti
+[t=1313ms] C5, A kilidini aldi
+[t=1313ms] C5 -> A tamponuna uretti (deger=27, dolu=1/5)
+[t=1314ms] C5, A kilidini birakti
+[t=1314ms] C9 <- A tamponundan oge tuketildi (deger=27, dolu=0/5)
+[t=1314ms] C9, A kilidini birakti
+[t=1318ms] P2, A kilidini aldi
+[t=1318ms] P2 -> A tamponuna oge uretildi (deger=28, dolu=1/5)
+[t=1318ms] P2, A kilidini birakti
+[t=1318ms] C1 <- A tamponundan tuketti (deger=28, dolu=0/5)
+[t=1318ms] C1, A kilidini birakti
+[t=1318ms] C1, B kilidini aldi
+[t=1318ms] C1 -> B tamponuna uretti (deger=28, dolu=1/5)
+[t=1318ms] C1, B kilidini birakti
+[t=1318ms] C8 <- B tamponundan tuketti (deger=28, dolu=0/5)
+[t=1319ms] C8, B kilidini birakti
+[t=1319ms] C8, A kilidini aldi
+[t=1319ms] C8 -> A tamponuna uretti (deger=28, dolu=1/5)
+[t=1319ms] C8, A kilidini birakti
+[t=1319ms] C10 <- A tamponundan oge tuketildi (deger=28, dolu=0/5)
+[t=1319ms] C10, A kilidini birakti
+[t=1323ms] C2, A kilidini aldi
+[t=1324ms] C5, B kilidini aldi
+[t=1324ms] C9, A kilidini aldi
+[t=1329ms] C1, A kilidini aldi
+[t=1329ms] C8, B kilidini aldi
+[t=1329ms] C10, A kilidini aldi
+[t=1409ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=1413ms] P1, A kilidini aldi
+[t=1413ms] P1 -> A tamponuna oge uretildi (deger=29, dolu=1/5)
+[t=1413ms] P1, A kilidini birakti
+[t=1413ms] C2 <- A tamponundan tuketti (deger=29, dolu=0/5)
+[t=1413ms] C2, A kilidini birakti
+[t=1413ms] C2, B kilidini aldi
+[t=1413ms] C2 -> B tamponuna uretti (deger=29, dolu=1/5)
+[t=1413ms] C2, B kilidini birakti
+[t=1414ms] C3 <- B tamponundan tuketti (deger=29, dolu=0/5)
+[t=1414ms] C3, B kilidini birakti
+[t=1414ms] C3, A kilidini aldi
+[t=1414ms] C3 -> A tamponuna uretti (deger=29, dolu=1/5)
+[t=1414ms] C3, A kilidini birakti
+[t=1414ms] C9 <- A tamponundan oge tuketildi (deger=29, dolu=0/5)
+[t=1414ms] C9, A kilidini birakti
+[t=1418ms] P2, A kilidini aldi
+[t=1418ms] P2 -> A tamponuna oge uretildi (deger=30, dolu=1/5)
+[t=1419ms] P2, A kilidini birakti
+[t=1419ms] C1 <- A tamponundan tuketti (deger=30, dolu=0/5)
+[t=1419ms] C1, A kilidini birakti
+[t=1419ms] C1, B kilidini aldi
+[t=1419ms] C1 -> B tamponuna uretti (deger=30, dolu=1/5)
+[t=1419ms] C1, B kilidini birakti
+[t=1420ms] C4 <- B tamponundan tuketti (deger=30, dolu=0/5)
+[t=1420ms] C4, B kilidini birakti
+[t=1420ms] C4, A kilidini aldi
+[t=1420ms] C4 -> A tamponuna uretti (deger=30, dolu=1/5)
+[t=1420ms] C4, A kilidini birakti
+[t=1420ms] C10 <- A tamponundan oge tuketildi (deger=30, dolu=0/5)
+[t=1421ms] C10, A kilidini birakti
+[t=1424ms] C2, A kilidini aldi
+[t=1424ms] C3, B kilidini aldi
+[t=1425ms] C9, A kilidini aldi
+[t=1430ms] C1, A kilidini aldi
+[t=1430ms] C4, B kilidini aldi
+[t=1431ms] C10, A kilidini aldi
+[t=1509ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=1514ms] P1, A kilidini aldi
+[t=1514ms] P1 -> A tamponuna oge uretildi (deger=31, dolu=1/5)
+[t=1514ms] P1, A kilidini birakti
+[t=1514ms] C2 <- A tamponundan tuketti (deger=31, dolu=0/5)
+[t=1514ms] C2, A kilidini birakti
+[t=1514ms] C2, B kilidini aldi
+[t=1514ms] C2 -> B tamponuna uretti (deger=31, dolu=1/5)
+[t=1514ms] C2, B kilidini birakti
+[t=1515ms] C5 <- B tamponundan tuketti (deger=31, dolu=0/5)
+[t=1515ms] C5, B kilidini birakti
+[t=1515ms] C5, A kilidini aldi
+[t=1515ms] C5 -> A tamponuna uretti (deger=31, dolu=1/5)
+[t=1515ms] C5, A kilidini birakti
+[t=1515ms] C9 <- A tamponundan oge tuketildi (deger=31, dolu=0/5)
+[t=1515ms] C9, A kilidini birakti
+[t=1519ms] P2, A kilidini aldi
+[t=1519ms] P2 -> A tamponuna oge uretildi (deger=32, dolu=1/5)
+[t=1519ms] P2, A kilidini birakti
+[t=1519ms] C1 <- A tamponundan tuketti (deger=32, dolu=0/5)
+[t=1519ms] C1, A kilidini birakti
+[t=1519ms] C1, B kilidini aldi
+[t=1520ms] C1 -> B tamponuna uretti (deger=32, dolu=1/5)
+[t=1520ms] C1, B kilidini birakti
+[t=1520ms] C8 <- B tamponundan tuketti (deger=32, dolu=0/5)
+[t=1520ms] C8, B kilidini birakti
+[t=1520ms] C8, A kilidini aldi
+[t=1520ms] C8 -> A tamponuna uretti (deger=32, dolu=1/5)
+[t=1520ms] C8, A kilidini birakti
+[t=1520ms] C10 <- A tamponundan oge tuketildi (deger=32, dolu=0/5)
+[t=1521ms] C10, A kilidini birakti
+[t=1525ms] C2, A kilidini aldi
+[t=1526ms] C5, B kilidini aldi
+[t=1526ms] C9, A kilidini aldi
+[t=1530ms] C1, A kilidini aldi
+[t=1531ms] C8, B kilidini aldi
+[t=1531ms] C10, A kilidini aldi
+[t=1610ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=1614ms] P1, A kilidini aldi
+[t=1615ms] P1 -> A tamponuna oge uretildi (deger=33, dolu=1/5)
+[t=1615ms] P1, A kilidini birakti
+[t=1615ms] C2 <- A tamponundan tuketti (deger=33, dolu=0/5)
+[t=1615ms] C2, A kilidini birakti
+[t=1615ms] C2, B kilidini aldi
+[t=1615ms] C2 -> B tamponuna uretti (deger=33, dolu=1/5)
+[t=1615ms] C2, B kilidini birakti
+[t=1616ms] C3 <- B tamponundan tuketti (deger=33, dolu=0/5)
+[t=1616ms] C3, B kilidini birakti
+[t=1616ms] C3, A kilidini aldi
+[t=1616ms] C3 -> A tamponuna uretti (deger=33, dolu=1/5)
+[t=1616ms] C3, A kilidini birakti
+[t=1616ms] C9 <- A tamponundan oge tuketildi (deger=33, dolu=0/5)
+[t=1616ms] C9, A kilidini birakti
+[t=1620ms] P2, A kilidini aldi
+[t=1620ms] P2 -> A tamponuna oge uretildi (deger=34, dolu=1/5)
+[t=1620ms] P2, A kilidini birakti
+[t=1620ms] C1 <- A tamponundan tuketti (deger=34, dolu=0/5)
+[t=1620ms] C1, A kilidini birakti
+[t=1620ms] C1, B kilidini aldi
+[t=1620ms] C1 -> B tamponuna uretti (deger=34, dolu=1/5)
+[t=1621ms] C1, B kilidini birakti
+[t=1621ms] C4 <- B tamponundan tuketti (deger=34, dolu=0/5)
+[t=1621ms] C4, B kilidini birakti
+[t=1621ms] C4, A kilidini aldi
+[t=1621ms] C4 -> A tamponuna uretti (deger=34, dolu=1/5)
+[t=1621ms] C4, A kilidini birakti
+[t=1621ms] C10 <- A tamponundan oge tuketildi (deger=34, dolu=0/5)
+[t=1621ms] C10, A kilidini birakti
+[t=1626ms] C2, A kilidini aldi
+[t=1626ms] C3, B kilidini aldi
+[t=1626ms] C9, A kilidini aldi
+[t=1631ms] C1, A kilidini aldi
+[t=1631ms] C4, B kilidini aldi
+[t=1632ms] C10, A kilidini aldi
+[t=1710ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=1715ms] P1, A kilidini aldi
+[t=1715ms] P1 -> A tamponuna oge uretildi (deger=35, dolu=1/5)
+[t=1715ms] P1, A kilidini birakti
+[t=1715ms] C2 <- A tamponundan tuketti (deger=35, dolu=0/5)
+[t=1716ms] C2, A kilidini birakti
+[t=1716ms] C2, B kilidini aldi
+[t=1716ms] C2 -> B tamponuna uretti (deger=35, dolu=1/5)
+[t=1716ms] C2, B kilidini birakti
+[t=1716ms] C5 <- B tamponundan tuketti (deger=35, dolu=0/5)
+[t=1716ms] C5, B kilidini birakti
+[t=1716ms] C5, A kilidini aldi
+[t=1716ms] C5 -> A tamponuna uretti (deger=35, dolu=1/5)
+[t=1716ms] C5, A kilidini birakti
+[t=1717ms] C9 <- A tamponundan oge tuketildi (deger=35, dolu=0/5)
+[t=1717ms] C9, A kilidini birakti
+[t=1720ms] P2, A kilidini aldi
+[t=1720ms] P2 -> A tamponuna oge uretildi (deger=36, dolu=1/5)
+[t=1721ms] P2, A kilidini birakti
+[t=1721ms] C1 <- A tamponundan tuketti (deger=36, dolu=0/5)
+[t=1721ms] C1, A kilidini birakti
+[t=1721ms] C1, B kilidini aldi
+[t=1721ms] C1 -> B tamponuna uretti (deger=36, dolu=1/5)
+[t=1721ms] C1, B kilidini birakti
+[t=1722ms] C8 <- B tamponundan tuketti (deger=36, dolu=0/5)
+[t=1722ms] C8, B kilidini birakti
+[t=1722ms] C8, A kilidini aldi
+[t=1722ms] C8 -> A tamponuna uretti (deger=36, dolu=1/5)
+[t=1722ms] C8, A kilidini birakti
+[t=1722ms] C10 <- A tamponundan oge tuketildi (deger=36, dolu=0/5)
+[t=1723ms] C10, A kilidini birakti
+[t=1726ms] C2, A kilidini aldi
+[t=1727ms] C5, B kilidini aldi
+[t=1730ms] C9, A kilidini aldi
+[t=1732ms] C1, A kilidini aldi
+[t=1733ms] C8, B kilidini aldi
+[t=1733ms] C10, A kilidini aldi
+[t=1811ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=1816ms] P1, A kilidini aldi
+[t=1816ms] P1 -> A tamponuna oge uretildi (deger=37, dolu=1/5)
+[t=1816ms] P1, A kilidini birakti
+[t=1816ms] C2 <- A tamponundan tuketti (deger=37, dolu=0/5)
+[t=1816ms] C2, A kilidini birakti
+[t=1816ms] C2, B kilidini aldi
+[t=1817ms] C2 -> B tamponuna uretti (deger=37, dolu=1/5)
+[t=1817ms] C2, B kilidini birakti
+[t=1817ms] C3 <- B tamponundan tuketti (deger=37, dolu=0/5)
+[t=1817ms] C3, B kilidini birakti
+[t=1817ms] C3, A kilidini aldi
+[t=1817ms] C3 -> A tamponuna uretti (deger=37, dolu=1/5)
+[t=1818ms] C3, A kilidini birakti
+[t=1818ms] C9 <- A tamponundan oge tuketildi (deger=37, dolu=0/5)
+[t=1818ms] C9, A kilidini birakti
+[t=1821ms] P2, A kilidini aldi
+[t=1821ms] P2 -> A tamponuna oge uretildi (deger=38, dolu=1/5)
+[t=1821ms] P2, A kilidini birakti
+[t=1822ms] C1 <- A tamponundan tuketti (deger=38, dolu=0/5)
+[t=1822ms] C1, A kilidini birakti
+[t=1822ms] C1, B kilidini aldi
+[t=1822ms] C1 -> B tamponuna uretti (deger=38, dolu=1/5)
+[t=1822ms] C1, B kilidini birakti
+[t=1823ms] C4 <- B tamponundan tuketti (deger=38, dolu=0/5)
+[t=1823ms] C4, B kilidini birakti
+[t=1823ms] C4, A kilidini aldi
+[t=1823ms] C4 -> A tamponuna uretti (deger=38, dolu=1/5)
+[t=1823ms] C4, A kilidini birakti
+[t=1823ms] C10 <- A tamponundan oge tuketildi (deger=38, dolu=0/5)
+[t=1824ms] C10, A kilidini birakti
+[t=1827ms] C2, A kilidini aldi
+[t=1828ms] C3, B kilidini aldi
+[t=1829ms] C9, A kilidini aldi
+[t=1833ms] C1, A kilidini aldi
+[t=1834ms] C4, B kilidini aldi
+[t=1834ms] C10, A kilidini aldi
+[t=1911ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=1916ms] P1, A kilidini aldi
+[t=1916ms] P1 -> A tamponuna oge uretildi (deger=39, dolu=1/5)
+[t=1917ms] P1, A kilidini birakti
+[t=1917ms] C2 <- A tamponundan tuketti (deger=39, dolu=0/5)
+[t=1917ms] C2, A kilidini birakti
+[t=1917ms] C2, B kilidini aldi
+[t=1917ms] C2 -> B tamponuna uretti (deger=39, dolu=1/5)
+[t=1917ms] C2, B kilidini birakti
+[t=1917ms] C5 <- B tamponundan tuketti (deger=39, dolu=0/5)
+[t=1918ms] C5, B kilidini birakti
+[t=1918ms] C5, A kilidini aldi
+[t=1918ms] C5 -> A tamponuna uretti (deger=39, dolu=1/5)
+[t=1918ms] C5, A kilidini birakti
+[t=1918ms] C9 <- A tamponundan oge tuketildi (deger=39, dolu=0/5)
+[t=1919ms] C9, A kilidini birakti
+[t=1922ms] P2, A kilidini aldi
+[t=1922ms] P2 -> A tamponuna oge uretildi (deger=40, dolu=1/5)
+[t=1922ms] P2, A kilidini birakti
+[t=1922ms] C1 <- A tamponundan tuketti (deger=40, dolu=0/5)
+[t=1922ms] C1, A kilidini birakti
+[t=1923ms] C1, B kilidini aldi
+[t=1923ms] C1 -> B tamponuna uretti (deger=40, dolu=1/5)
+[t=1923ms] C1, B kilidini birakti
+[t=1923ms] C8 <- B tamponundan tuketti (deger=40, dolu=0/5)
+[t=1923ms] C8, B kilidini birakti
+[t=1923ms] C8, A kilidini aldi
+[t=1923ms] C8 -> A tamponuna uretti (deger=40, dolu=1/5)
+[t=1923ms] C8, A kilidini birakti
+[t=1924ms] C10 <- A tamponundan oge tuketildi (deger=40, dolu=0/5)
+[t=1924ms] C10, A kilidini birakti
+[t=1928ms] C2, A kilidini aldi
+[t=1928ms] C5, B kilidini aldi
+[t=1929ms] C9, A kilidini aldi
+[t=1933ms] C1, A kilidini aldi
+[t=1934ms] C8, B kilidini aldi
+[t=1934ms] C10, A kilidini aldi
+[t=2012ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=2017ms] P1, A kilidini aldi
+[t=2017ms] P1 -> A tamponuna oge uretildi (deger=41, dolu=1/5)
+[t=2017ms] P1, A kilidini birakti
+[t=2017ms] C2 <- A tamponundan tuketti (deger=41, dolu=0/5)
+[t=2018ms] C2, A kilidini birakti
+[t=2018ms] C2, B kilidini aldi
+[t=2018ms] C2 -> B tamponuna uretti (deger=41, dolu=1/5)
+[t=2018ms] C2, B kilidini birakti
+[t=2018ms] C3 <- B tamponundan tuketti (deger=41, dolu=0/5)
+[t=2018ms] C3, B kilidini birakti
+[t=2018ms] C3, A kilidini aldi
+[t=2019ms] C3 -> A tamponuna uretti (deger=41, dolu=1/5)
+[t=2019ms] C3, A kilidini birakti
+[t=2019ms] C9 <- A tamponundan oge tuketildi (deger=41, dolu=0/5)
+[t=2019ms] C9, A kilidini birakti
+[t=2023ms] P2, A kilidini aldi
+[t=2023ms] P2 -> A tamponuna oge uretildi (deger=42, dolu=1/5)
+[t=2023ms] P2, A kilidini birakti
+[t=2023ms] C1 <- A tamponundan tuketti (deger=42, dolu=0/5)
+[t=2023ms] C1, A kilidini birakti
+[t=2023ms] C1, B kilidini aldi
+[t=2023ms] C1 -> B tamponuna uretti (deger=42, dolu=1/5)
+[t=2024ms] C1, B kilidini birakti
+[t=2024ms] C4 <- B tamponundan tuketti (deger=42, dolu=0/5)
+[t=2024ms] C4, B kilidini birakti
+[t=2024ms] C4, A kilidini aldi
+[t=2024ms] C4 -> A tamponuna uretti (deger=42, dolu=1/5)
+[t=2025ms] C4, A kilidini birakti
+[t=2025ms] C10 <- A tamponundan oge tuketildi (deger=42, dolu=0/5)
+[t=2025ms] C10, A kilidini birakti
+[t=2028ms] C2, A kilidini aldi
+[t=2029ms] C3, B kilidini aldi
+[t=2030ms] C9, A kilidini aldi
+[t=2034ms] C1, A kilidini aldi
+[t=2035ms] C4, B kilidini aldi
+[t=2035ms] C10, A kilidini aldi
+[t=2112ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=2118ms] P1, A kilidini aldi
+[t=2118ms] P1 -> A tamponuna oge uretildi (deger=43, dolu=1/5)
+[t=2118ms] P1, A kilidini birakti
+[t=2118ms] C2 <- A tamponundan tuketti (deger=43, dolu=0/5)
+[t=2118ms] C2, A kilidini birakti
+[t=2118ms] C2, B kilidini aldi
+[t=2118ms] C2 -> B tamponuna uretti (deger=43, dolu=1/5)
+[t=2118ms] C2, B kilidini birakti
+[t=2118ms] C5 <- B tamponundan tuketti (deger=43, dolu=0/5)
+[t=2118ms] C5, B kilidini birakti
+[t=2118ms] C5, A kilidini aldi
+[t=2118ms] C5 -> A tamponuna uretti (deger=43, dolu=1/5)
+[t=2119ms] C5, A kilidini birakti
+[t=2119ms] C9 <- A tamponundan oge tuketildi (deger=43, dolu=0/5)
+[t=2119ms] C9, A kilidini birakti
+[t=2123ms] P2, A kilidini aldi
+[t=2123ms] P2 -> A tamponuna oge uretildi (deger=44, dolu=1/5)
+[t=2123ms] P2, A kilidini birakti
+[t=2124ms] C1 <- A tamponundan tuketti (deger=44, dolu=0/5)
+[t=2124ms] C1, A kilidini birakti
+[t=2124ms] C1, B kilidini aldi
+[t=2124ms] C1 -> B tamponuna uretti (deger=44, dolu=1/5)
+[t=2124ms] C1, B kilidini birakti
+[t=2124ms] C8 <- B tamponundan tuketti (deger=44, dolu=0/5)
+[t=2124ms] C8, B kilidini birakti
+[t=2124ms] C8, A kilidini aldi
+[t=2124ms] C8 -> A tamponuna uretti (deger=44, dolu=1/5)
+[t=2125ms] C8, A kilidini birakti
+[t=2125ms] C10 <- A tamponundan oge tuketildi (deger=44, dolu=0/5)
+[t=2125ms] C10, A kilidini birakti
+[t=2129ms] C2, A kilidini aldi
+[t=2129ms] C9, A kilidini aldi
+[t=2129ms] C5, B kilidini aldi
+[t=2135ms] C1, A kilidini aldi
+[t=2135ms] C8, B kilidini aldi
+[t=2135ms] C10, A kilidini aldi
+[t=2213ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=2218ms] P1, A kilidini aldi
+[t=2218ms] P1 -> A tamponuna oge uretildi (deger=45, dolu=1/5)
+[t=2218ms] P1, A kilidini birakti
+[t=2219ms] C2 <- A tamponundan tuketti (deger=45, dolu=0/5)
+[t=2219ms] C2, A kilidini birakti
+[t=2219ms] C2, B kilidini aldi
+[t=2219ms] C2 -> B tamponuna uretti (deger=45, dolu=1/5)
+[t=2219ms] C2, B kilidini birakti
+[t=2219ms] C3 <- B tamponundan tuketti (deger=45, dolu=0/5)
+[t=2219ms] C3, B kilidini birakti
+[t=2219ms] C3, A kilidini aldi
+[t=2219ms] C3 -> A tamponuna uretti (deger=45, dolu=1/5)
+[t=2220ms] C3, A kilidini birakti
+[t=2220ms] C9 <- A tamponundan oge tuketildi (deger=45, dolu=0/5)
+[t=2220ms] C9, A kilidini birakti
+[t=2224ms] P2, A kilidini aldi
+[t=2224ms] P2 -> A tamponuna oge uretildi (deger=46, dolu=1/5)
+[t=2224ms] P2, A kilidini birakti
+[t=2227ms] C1 <- A tamponundan tuketti (deger=46, dolu=0/5)
+[t=2227ms] C1, A kilidini birakti
+[t=2227ms] C1, B kilidini aldi
+[t=2227ms] C1 -> B tamponuna uretti (deger=46, dolu=1/5)
+[t=2227ms] C1, B kilidini birakti
+[t=2227ms] C4 <- B tamponundan tuketti (deger=46, dolu=0/5)
+[t=2227ms] C4, B kilidini birakti
+[t=2227ms] C4, A kilidini aldi
+[t=2227ms] C4 -> A tamponuna uretti (deger=46, dolu=1/5)
+[t=2228ms] C4, A kilidini birakti
+[t=2228ms] C10 <- A tamponundan oge tuketildi (deger=46, dolu=0/5)
+[t=2228ms] C10, A kilidini birakti
+[t=2230ms] C2, A kilidini aldi
+[t=2230ms] C3, B kilidini aldi
+[t=2230ms] C9, A kilidini aldi
+[t=2237ms] C1, A kilidini aldi
+[t=2238ms] C4, B kilidini aldi
+[t=2238ms] C10, A kilidini aldi
+[t=2313ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=2319ms] P1, A kilidini aldi
+[t=2319ms] P1 -> A tamponuna oge uretildi (deger=47, dolu=1/5)
+[t=2319ms] P1, A kilidini birakti
+[t=2319ms] C2 <- A tamponundan tuketti (deger=47, dolu=0/5)
+[t=2319ms] C2, A kilidini birakti
+[t=2320ms] C2, B kilidini aldi
+[t=2320ms] C2 -> B tamponuna uretti (deger=47, dolu=1/5)
+[t=2320ms] C2, B kilidini birakti
+[t=2320ms] C5 <- B tamponundan tuketti (deger=47, dolu=0/5)
+[t=2320ms] C5, B kilidini birakti
+[t=2320ms] C5, A kilidini aldi
+[t=2320ms] C5 -> A tamponuna uretti (deger=47, dolu=1/5)
+[t=2320ms] C5, A kilidini birakti
+[t=2321ms] C9 <- A tamponundan oge tuketildi (deger=47, dolu=0/5)
+[t=2321ms] C9, A kilidini birakti
+[t=2327ms] P2, A kilidini aldi
+[t=2327ms] P2 -> A tamponuna oge uretildi (deger=48, dolu=1/5)
+[t=2327ms] P2, A kilidini birakti
+[t=2327ms] C1 <- A tamponundan tuketti (deger=48, dolu=0/5)
+[t=2327ms] C1, A kilidini birakti
+[t=2328ms] C1, B kilidini aldi
+[t=2328ms] C1 -> B tamponuna uretti (deger=48, dolu=1/5)
+[t=2328ms] C1, B kilidini birakti
+[t=2328ms] C8 <- B tamponundan tuketti (deger=48, dolu=0/5)
+[t=2328ms] C8, B kilidini birakti
+[t=2328ms] C8, A kilidini aldi
+[t=2328ms] C8 -> A tamponuna uretti (deger=48, dolu=1/5)
+[t=2328ms] C8, A kilidini birakti
+[t=2328ms] C10 <- A tamponundan oge tuketildi (deger=48, dolu=0/5)
+[t=2329ms] C10, A kilidini birakti
+[t=2330ms] C2, A kilidini aldi
+[t=2331ms] C5, B kilidini aldi
+[t=2331ms] C9, A kilidini aldi
+[t=2338ms] C1, A kilidini aldi
+[t=2339ms] C8, B kilidini aldi
+[t=2339ms] C10, A kilidini aldi
+[t=2414ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=2420ms] P1, A kilidini aldi
+[t=2420ms] P1 -> A tamponuna oge uretildi (deger=49, dolu=1/5)
+[t=2420ms] P1, A kilidini birakti
+[t=2420ms] C2 <- A tamponundan tuketti (deger=49, dolu=0/5)
+[t=2420ms] C2, A kilidini birakti
+[t=2420ms] C2, B kilidini aldi
+[t=2420ms] C2 -> B tamponuna uretti (deger=49, dolu=1/5)
+[t=2420ms] C2, B kilidini birakti
+[t=2421ms] C3 <- B tamponundan tuketti (deger=49, dolu=0/5)
+[t=2421ms] C3, B kilidini birakti
+[t=2421ms] C3, A kilidini aldi
+[t=2421ms] C3 -> A tamponuna uretti (deger=49, dolu=1/5)
+[t=2421ms] C3, A kilidini birakti
+[t=2422ms] C9 <- A tamponundan oge tuketildi (deger=49, dolu=0/5)
+[t=2422ms] C9, A kilidini birakti
+[t=2428ms] P2, A kilidini aldi
+[t=2428ms] P2 -> A tamponuna oge uretildi (deger=50, dolu=1/5)
+[t=2428ms] P2, A kilidini birakti
+[t=2428ms] C1 <- A tamponundan tuketti (deger=50, dolu=0/5)
+[t=2428ms] C1, A kilidini birakti
+[t=2428ms] C1, B kilidini aldi
+[t=2428ms] C1 -> B tamponuna uretti (deger=50, dolu=1/5)
+[t=2429ms] C1, B kilidini birakti
+[t=2429ms] C4 <- B tamponundan tuketti (deger=50, dolu=0/5)
+[t=2429ms] C4, B kilidini birakti
+[t=2429ms] C4, A kilidini aldi
+[t=2429ms] C4 -> A tamponuna uretti (deger=50, dolu=1/5)
+[t=2429ms] C4, A kilidini birakti
+[t=2430ms] C10 <- A tamponundan oge tuketildi (deger=50, dolu=0/5)
+[t=2430ms] C10, A kilidini birakti
+[t=2431ms] C2, A kilidini aldi
+[t=2432ms] C3, B kilidini aldi
+[t=2432ms] C9, A kilidini aldi
+[t=2439ms] C1, A kilidini aldi
+[t=2440ms] C10, A kilidini aldi
+[t=2440ms] C4, B kilidini aldi
+[t=2514ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=2520ms] P1, A kilidini aldi
+[t=2521ms] P1 -> A tamponuna oge uretildi (deger=51, dolu=1/5)
+[t=2523ms] P1, A kilidini birakti
+[t=2523ms] C2 <- A tamponundan tuketti (deger=51, dolu=0/5)
+[t=2523ms] C2, A kilidini birakti
+[t=2523ms] C2, B kilidini aldi
+[t=2523ms] C2 -> B tamponuna uretti (deger=51, dolu=1/5)
+[t=2523ms] C2, B kilidini birakti
+[t=2524ms] C5 <- B tamponundan tuketti (deger=51, dolu=0/5)
+[t=2524ms] C5, B kilidini birakti
+[t=2524ms] C5, A kilidini aldi
+[t=2524ms] C5 -> A tamponuna uretti (deger=51, dolu=1/5)
+[t=2524ms] C5, A kilidini birakti
+[t=2524ms] C9 <- A tamponundan oge tuketildi (deger=51, dolu=0/5)
+[t=2524ms] C9, A kilidini birakti
+[t=2528ms] P2, A kilidini aldi
+[t=2528ms] P2 -> A tamponuna oge uretildi (deger=52, dolu=1/5)
+[t=2529ms] P2, A kilidini birakti
+[t=2529ms] C1 <- A tamponundan tuketti (deger=52, dolu=0/5)
+[t=2529ms] C1, A kilidini birakti
+[t=2529ms] C1, B kilidini aldi
+[t=2529ms] C1 -> B tamponuna uretti (deger=52, dolu=1/5)
+[t=2529ms] C1, B kilidini birakti
+[t=2529ms] C8 <- B tamponundan tuketti (deger=52, dolu=0/5)
+[t=2530ms] C8, B kilidini birakti
+[t=2530ms] C8, A kilidini aldi
+[t=2530ms] C8 -> A tamponuna uretti (deger=52, dolu=1/5)
+[t=2530ms] C8, A kilidini birakti
+[t=2530ms] C10 <- A tamponundan oge tuketildi (deger=52, dolu=0/5)
+[t=2530ms] C10, A kilidini birakti
+[t=2534ms] C2, A kilidini aldi
+[t=2534ms] C5, B kilidini aldi
+[t=2535ms] C9, A kilidini aldi
+[t=2540ms] C1, A kilidini aldi
+[t=2540ms] C8, B kilidini aldi
+[t=2541ms] C10, A kilidini aldi
+[t=2615ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=2623ms] P1, A kilidini aldi
+[t=2623ms] P1 -> A tamponuna oge uretildi (deger=53, dolu=1/5)
+[t=2624ms] P1, A kilidini birakti
+[t=2624ms] C2 <- A tamponundan tuketti (deger=53, dolu=0/5)
+[t=2624ms] C2, A kilidini birakti
+[t=2624ms] C2, B kilidini aldi
+[t=2624ms] C2 -> B tamponuna uretti (deger=53, dolu=1/5)
+[t=2624ms] C2, B kilidini birakti
+[t=2624ms] C3 <- B tamponundan tuketti (deger=53, dolu=0/5)
+[t=2624ms] C3, B kilidini birakti
+[t=2625ms] C3, A kilidini aldi
+[t=2625ms] C3 -> A tamponuna uretti (deger=53, dolu=1/5)
+[t=2625ms] C3, A kilidini birakti
+[t=2625ms] C9 <- A tamponundan oge tuketildi (deger=53, dolu=0/5)
+[t=2625ms] C9, A kilidini birakti
+[t=2629ms] P2, A kilidini aldi
+[t=2629ms] P2 -> A tamponuna oge uretildi (deger=54, dolu=1/5)
+[t=2629ms] P2, A kilidini birakti
+[t=2629ms] C1 <- A tamponundan tuketti (deger=54, dolu=0/5)
+[t=2630ms] C1, A kilidini birakti
+[t=2630ms] C1, B kilidini aldi
+[t=2630ms] C1 -> B tamponuna uretti (deger=54, dolu=1/5)
+[t=2630ms] C1, B kilidini birakti
+[t=2630ms] C4 <- B tamponundan tuketti (deger=54, dolu=0/5)
+[t=2630ms] C4, B kilidini birakti
+[t=2630ms] C4, A kilidini aldi
+[t=2631ms] C4 -> A tamponuna uretti (deger=54, dolu=1/5)
+[t=2631ms] C4, A kilidini birakti
+[t=2631ms] C10 <- A tamponundan oge tuketildi (deger=54, dolu=0/5)
+[t=2631ms] C10, A kilidini birakti
+[t=2635ms] C2, A kilidini aldi
+[t=2635ms] C3, B kilidini aldi
+[t=2636ms] C9, A kilidini aldi
+[t=2640ms] C1, A kilidini aldi
+[t=2641ms] C4, B kilidini aldi
+[t=2641ms] C10, A kilidini aldi
+[t=2715ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=2724ms] P1, A kilidini aldi
+[t=2724ms] P1 -> A tamponuna oge uretildi (deger=55, dolu=1/5)
+[t=2724ms] P1, A kilidini birakti
+[t=2724ms] C2 <- A tamponundan tuketti (deger=55, dolu=0/5)
+[t=2724ms] C2, A kilidini birakti
+[t=2724ms] C2, B kilidini aldi
+[t=2725ms] C2 -> B tamponuna uretti (deger=55, dolu=1/5)
+[t=2725ms] C2, B kilidini birakti
+[t=2725ms] C5 <- B tamponundan tuketti (deger=55, dolu=0/5)
+[t=2725ms] C5, B kilidini birakti
+[t=2725ms] C5, A kilidini aldi
+[t=2725ms] C5 -> A tamponuna uretti (deger=55, dolu=1/5)
+[t=2726ms] C5, A kilidini birakti
+[t=2726ms] C9 <- A tamponundan oge tuketildi (deger=55, dolu=0/5)
+[t=2726ms] C9, A kilidini birakti
+[t=2730ms] P2, A kilidini aldi
+[t=2730ms] P2 -> A tamponuna oge uretildi (deger=56, dolu=1/5)
+[t=2730ms] P2, A kilidini birakti
+[t=2730ms] C1 <- A tamponundan tuketti (deger=56, dolu=0/5)
+[t=2730ms] C1, A kilidini birakti
+[t=2730ms] C1, B kilidini aldi
+[t=2730ms] C1 -> B tamponuna uretti (deger=56, dolu=1/5)
+[t=2732ms] C1, B kilidini birakti
+[t=2732ms] C8 <- B tamponundan tuketti (deger=56, dolu=0/5)
+[t=2733ms] C8, B kilidini birakti
+[t=2733ms] C8, A kilidini aldi
+[t=2733ms] C8 -> A tamponuna uretti (deger=56, dolu=1/5)
+[t=2733ms] C8, A kilidini birakti
+[t=2733ms] C10 <- A tamponundan oge tuketildi (deger=56, dolu=0/5)
+[t=2733ms] C10, A kilidini birakti
+[t=2735ms] C2, A kilidini aldi
+[t=2736ms] C5, B kilidini aldi
+[t=2737ms] C9, A kilidini aldi
+[t=2743ms] C1, A kilidini aldi
+[t=2743ms] C8, B kilidini aldi
+[t=2743ms] C10, A kilidini aldi
+[t=2816ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=2825ms] P1, A kilidini aldi
+[t=2825ms] P1 -> A tamponuna oge uretildi (deger=57, dolu=1/5)
+[t=2825ms] P1, A kilidini birakti
+[t=2825ms] C2 <- A tamponundan tuketti (deger=57, dolu=0/5)
+[t=2825ms] C2, A kilidini birakti
+[t=2825ms] C2, B kilidini aldi
+[t=2825ms] C2 -> B tamponuna uretti (deger=57, dolu=1/5)
+[t=2825ms] C2, B kilidini birakti
+[t=2826ms] C3 <- B tamponundan tuketti (deger=57, dolu=0/5)
+[t=2826ms] C3, B kilidini birakti
+[t=2826ms] C3, A kilidini aldi
+[t=2826ms] C3 -> A tamponuna uretti (deger=57, dolu=1/5)
+[t=2826ms] C3, A kilidini birakti
+[t=2827ms] C9 <- A tamponundan oge tuketildi (deger=57, dolu=0/5)
+[t=2827ms] C9, A kilidini birakti
+[t=2830ms] P2, A kilidini aldi
+[t=2830ms] P2 -> A tamponuna oge uretildi (deger=58, dolu=1/5)
+[t=2830ms] P2, A kilidini birakti
+[t=2831ms] C1 <- A tamponundan tuketti (deger=58, dolu=0/5)
+[t=2831ms] C1, A kilidini birakti
+[t=2831ms] C1, B kilidini aldi
+[t=2831ms] C1 -> B tamponuna uretti (deger=58, dolu=1/5)
+[t=2831ms] C1, B kilidini birakti
+[t=2831ms] C4 <- B tamponundan tuketti (deger=58, dolu=0/5)
+[t=2831ms] C4, B kilidini birakti
+[t=2831ms] C4, A kilidini aldi
+[t=2831ms] C4 -> A tamponuna uretti (deger=58, dolu=1/5)
+[t=2832ms] C4, A kilidini birakti
+[t=2832ms] C10 <- A tamponundan oge tuketildi (deger=58, dolu=0/5)
+[t=2832ms] C10, A kilidini birakti
+[t=2836ms] C2, A kilidini aldi
+[t=2837ms] C3, B kilidini aldi
+[t=2837ms] C9, A kilidini aldi
+[t=2841ms] C1, A kilidini aldi
+[t=2842ms] C4, B kilidini aldi
+[t=2842ms] C10, A kilidini aldi
+[t=2916ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=2925ms] P1, A kilidini aldi
+[t=2925ms] P1 -> A tamponuna oge uretildi (deger=59, dolu=1/5)
+[t=2926ms] P1, A kilidini birakti
+[t=2926ms] C2 <- A tamponundan tuketti (deger=59, dolu=0/5)
+[t=2926ms] C2, A kilidini birakti
+[t=2926ms] C2, B kilidini aldi
+[t=2926ms] C2 -> B tamponuna uretti (deger=59, dolu=1/5)
+[t=2926ms] C2, B kilidini birakti
+[t=2926ms] C5 <- B tamponundan tuketti (deger=59, dolu=0/5)
+[t=2927ms] C5, B kilidini birakti
+[t=2927ms] C5, A kilidini aldi
+[t=2927ms] C5 -> A tamponuna uretti (deger=59, dolu=1/5)
+[t=2927ms] C5, A kilidini birakti
+[t=2927ms] C9 <- A tamponundan oge tuketildi (deger=59, dolu=0/5)
+[t=2927ms] C9, A kilidini birakti
+[t=2931ms] P2, A kilidini aldi
+[t=2931ms] P2 -> A tamponuna oge uretildi (deger=60, dolu=1/5)
+[t=2931ms] P2, A kilidini birakti
+[t=2931ms] C1 <- A tamponundan tuketti (deger=60, dolu=0/5)
+[t=2932ms] C1, A kilidini birakti
+[t=2932ms] C1, B kilidini aldi
+[t=2932ms] C1 -> B tamponuna uretti (deger=60, dolu=1/5)
+[t=2932ms] C1, B kilidini birakti
+[t=2932ms] C8 <- B tamponundan tuketti (deger=60, dolu=0/5)
+[t=2932ms] C8, B kilidini birakti
+[t=2932ms] C8, A kilidini aldi
+[t=2932ms] C8 -> A tamponuna uretti (deger=60, dolu=1/5)
+[t=2933ms] C8, A kilidini birakti
+[t=2933ms] C10 <- A tamponundan oge tuketildi (deger=60, dolu=0/5)
+[t=2933ms] C10, A kilidini birakti
+[t=2937ms] C2, A kilidini aldi
+[t=2937ms] C5, B kilidini aldi
+[t=2938ms] C9, A kilidini aldi
+[t=2942ms] C1, A kilidini aldi
+[t=2943ms] C8, B kilidini aldi
+[t=2943ms] C10, A kilidini aldi
+[t=3017ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=3026ms] P1, A kilidini aldi
+[t=3026ms] P1 -> A tamponuna oge uretildi (deger=61, dolu=1/5)
+[t=3027ms] P1, A kilidini birakti
+[t=3027ms] C2 <- A tamponundan tuketti (deger=61, dolu=0/5)
+[t=5374ms] C2, A kilidini birakti
+[t=5374ms] C2, B kilidini aldi
+[t=3117ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C9(bekliyor:A) -> C1 (kurtarma: C9)
+[t=5375ms] [BLOKE UYARISI] P1, A kaynagi icin 2248 ms'dir bekliyor
+[t=5375ms] [BLOKE UYARISI] P2, A kaynagi icin 2343 ms'dir bekliyor
+[t=5375ms] [BLOKE UYARISI] C1, A kaynagi icin 2433 ms'dir bekliyor
+[t=5375ms] [BLOKE UYARISI] C3, B kaynagi icin 2538 ms'dir bekliyor
+[t=5375ms] [BLOKE UYARISI] C4, B kaynagi icin 2533 ms'dir bekliyor
+[t=5375ms] [BLOKE UYARISI] C5, B kaynagi icin 2437 ms'dir bekliyor
+[t=5375ms] [BLOKE UYARISI] C8, B kaynagi icin 2432 ms'dir bekliyor
+[t=5376ms] [BLOKE UYARISI] C9, A kaynagi icin 2437 ms'dir bekliyor
+[t=5376ms] [BLOKE UYARISI] C10, A kaynagi icin 2431 ms'dir bekliyor
+[t=5375ms] C2 -> B tamponuna uretti (deger=61, dolu=1/5)
+[t=5376ms] C2, B kilidini birakti
+[t=5375ms] P1, A kilidini aldi
+[t=5376ms] P1 -> A tamponuna oge uretildi (deger=62, dolu=1/5)
+[t=5376ms] C7 <- B tamponundan tuketti (deger=61, dolu=0/5)
+[t=5377ms] C7, B kilidini birakti
+[t=5377ms] P1, A kilidini birakti
+[t=5377ms] C9 <- A tamponundan oge tuketildi (deger=62, dolu=0/5)
+[t=5377ms] C9, A kilidini birakti
+[t=5378ms] P2, A kilidini aldi
+[t=5378ms] P2 -> A tamponuna oge uretildi (deger=63, dolu=1/5)
+[t=5378ms] P2, A kilidini birakti
+[t=5378ms] C7, A kilidini aldi
+[t=5378ms] C7 -> A tamponuna uretti (deger=61, dolu=2/5)
+[t=5378ms] C7, A kilidini birakti
+[t=5378ms] C1 <- A tamponundan tuketti (deger=63, dolu=1/5)
+[t=5378ms] C1, A kilidini birakti
+[t=5379ms] C1, B kilidini aldi
+[t=5379ms] C1 -> B tamponuna uretti (deger=63, dolu=1/5)
+[t=5379ms] C10 <- A tamponundan oge tuketildi (deger=61, dolu=0/5)
+[t=5379ms] C10, A kilidini birakti
+[t=5379ms] C1, B kilidini birakti
+[t=5379ms] C6 <- B tamponundan tuketti (deger=63, dolu=0/5)
+[t=5379ms] C6, B kilidini birakti
+[t=5380ms] C6, A kilidini aldi
+[t=5380ms] C6 -> A tamponuna uretti (deger=63, dolu=1/5)
+[t=5380ms] C6, A kilidini birakti
+[t=5386ms] C2, A kilidini aldi
+[t=5387ms] C2 <- A tamponundan tuketti (deger=63, dolu=0/5)
+[t=5387ms] C2, A kilidini birakti
+[t=5387ms] C2, B kilidini aldi
+[t=5387ms] C2 -> B tamponuna uretti (deger=63, dolu=1/5)
+[t=5387ms] C2, B kilidini birakti
+[t=5387ms] C3 <- B tamponundan tuketti (deger=63, dolu=0/5)
+[t=5387ms] C3, B kilidini birakti
+[t=5387ms] C3, A kilidini aldi
+[t=5387ms] C3 -> A tamponuna uretti (deger=63, dolu=1/5)
+[t=5387ms] C3, A kilidini birakti
+[t=5387ms] C9, A kilidini aldi
+[t=5388ms] C9 <- A tamponundan oge tuketildi (deger=63, dolu=0/5)
+[t=5388ms] C9, A kilidini birakti
+[t=5389ms] C7, B kilidini aldi
+[t=5389ms] C10, A kilidini aldi
+[t=5390ms] C1, A kilidini aldi
+[t=5390ms] C6, B kilidini aldi
+[t=5397ms] C2, A kilidini aldi
+[t=5397ms] C3, B kilidini aldi
+[t=5398ms] C9, A kilidini aldi
+[t=5476ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=5477ms] P1, A kilidini aldi
+[t=5477ms] P1 -> A tamponuna oge uretildi (deger=64, dolu=1/5)
+[t=5478ms] P1, A kilidini birakti
+[t=5478ms] C10 <- A tamponundan oge tuketildi (deger=64, dolu=0/5)
+[t=5478ms] C10, A kilidini birakti
+[t=5478ms] P2, A kilidini aldi
+[t=5479ms] P2 -> A tamponuna oge uretildi (deger=65, dolu=1/5)
+[t=5479ms] P2, A kilidini birakti
+[t=5479ms] C1 <- A tamponundan tuketti (deger=65, dolu=0/5)
+[t=5479ms] C1, A kilidini birakti
+[t=5479ms] C1, B kilidini aldi
+[t=5479ms] C1 -> B tamponuna uretti (deger=65, dolu=1/5)
+[t=5479ms] C1, B kilidini birakti
+[t=5479ms] C5 <- B tamponundan tuketti (deger=65, dolu=0/5)
+[t=5480ms] C5, B kilidini birakti
+[t=5480ms] C5, A kilidini aldi
+[t=5480ms] C5 -> A tamponuna uretti (deger=65, dolu=1/5)
+[t=5480ms] C5, A kilidini birakti
+[t=5480ms] C2 <- A tamponundan tuketti (deger=65, dolu=0/5)
+[t=5480ms] C2, A kilidini birakti
+[t=5480ms] C2, B kilidini aldi
+[t=5480ms] C2 -> B tamponuna uretti (deger=65, dolu=1/5)
+[t=5481ms] C2, B kilidini birakti
+[t=5481ms] C8 <- B tamponundan tuketti (deger=65, dolu=0/5)
+[t=5481ms] C8, B kilidini birakti
+[t=5481ms] C8, A kilidini aldi
+[t=5481ms] C8 -> A tamponuna uretti (deger=65, dolu=1/5)
+[t=5481ms] C8, A kilidini birakti
+[t=5484ms] C9 <- A tamponundan oge tuketildi (deger=65, dolu=0/5)
+[t=5484ms] C9, A kilidini birakti
+[t=5488ms] C10, A kilidini aldi
+[t=5490ms] C1, A kilidini aldi
+[t=5490ms] C5, B kilidini aldi
+[t=5491ms] C2, A kilidini aldi
+[t=5494ms] C8, B kilidini aldi
+[t=5495ms] C9, A kilidini aldi
+[t=5577ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=5578ms] P1, A kilidini aldi
+[t=5578ms] P1 -> A tamponuna oge uretildi (deger=66, dolu=1/5)
+[t=5578ms] P1, A kilidini birakti
+[t=5579ms] C10 <- A tamponundan oge tuketildi (deger=66, dolu=0/5)
+[t=5579ms] C10, A kilidini birakti
+[t=5579ms] P2, A kilidini aldi
+[t=5579ms] P2 -> A tamponuna oge uretildi (deger=67, dolu=1/5)
+[t=5579ms] P2, A kilidini birakti
+[t=5579ms] C1 <- A tamponundan tuketti (deger=67, dolu=0/5)
+[t=5580ms] C1, A kilidini birakti
+[t=5580ms] C1, B kilidini aldi
+[t=5580ms] C1 -> B tamponuna uretti (deger=67, dolu=1/5)
+[t=5580ms] C1, B kilidini birakti
+[t=5580ms] C7 <- B tamponundan tuketti (deger=67, dolu=0/5)
+[t=5580ms] C7, B kilidini birakti
+[t=5581ms] C7, A kilidini aldi
+[t=5581ms] C7 -> A tamponuna uretti (deger=67, dolu=1/5)
+[t=5581ms] C7, A kilidini birakti
+[t=5581ms] C2 <- A tamponundan tuketti (deger=67, dolu=0/5)
+[t=5581ms] C2, A kilidini birakti
+[t=5581ms] C2, B kilidini aldi
+[t=5581ms] C2 -> B tamponuna uretti (deger=67, dolu=1/5)
+[t=5581ms] C2, B kilidini birakti
+[t=5581ms] C6 <- B tamponundan tuketti (deger=67, dolu=0/5)
+[t=5582ms] C6, B kilidini birakti
+[t=5582ms] C6, A kilidini aldi
+[t=5582ms] C6 -> A tamponuna uretti (deger=67, dolu=1/5)
+[t=5582ms] C6, A kilidini birakti
+[t=5582ms] C9 <- A tamponundan oge tuketildi (deger=67, dolu=0/5)
+[t=5582ms] C9, A kilidini birakti
+[t=5589ms] C10, A kilidini aldi
+[t=5591ms] C1, A kilidini aldi
+[t=5591ms] C7, B kilidini aldi
+[t=5592ms] C2, A kilidini aldi
+[t=5592ms] C6, B kilidini aldi
+[t=5593ms] C9, A kilidini aldi
+[t=5677ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=5679ms] P1, A kilidini aldi
+[t=5679ms] P1 -> A tamponuna oge uretildi (deger=68, dolu=1/5)
+[t=5679ms] P1, A kilidini birakti
+[t=5679ms] C10 <- A tamponundan oge tuketildi (deger=68, dolu=0/5)
+[t=5679ms] C10, A kilidini birakti
+[t=5680ms] P2, A kilidini aldi
+[t=5680ms] P2 -> A tamponuna oge uretildi (deger=69, dolu=1/5)
+[t=5680ms] P2, A kilidini birakti
+[t=5680ms] C1 <- A tamponundan tuketti (deger=69, dolu=0/5)
+[t=5680ms] C1, A kilidini birakti
+[t=5680ms] C1, B kilidini aldi
+[t=5680ms] C1 -> B tamponuna uretti (deger=69, dolu=1/5)
+[t=5681ms] C1, B kilidini birakti
+[t=5681ms] C5 <- B tamponundan tuketti (deger=69, dolu=0/5)
+[t=5681ms] C5, B kilidini birakti
+[t=5681ms] C5, A kilidini aldi
+[t=5681ms] C5 -> A tamponuna uretti (deger=69, dolu=1/5)
+[t=5681ms] C5, A kilidini birakti
+[t=5682ms] C2 <- A tamponundan tuketti (deger=69, dolu=0/5)
+[t=5682ms] C2, A kilidini birakti
+[t=5682ms] C2, B kilidini aldi
+[t=5682ms] C2 -> B tamponuna uretti (deger=69, dolu=1/5)
+[t=5682ms] C2, B kilidini birakti
+[t=5683ms] C8 <- B tamponundan tuketti (deger=69, dolu=0/5)
+[t=5683ms] C8, B kilidini birakti
+[t=5683ms] C8, A kilidini aldi
+[t=5683ms] C8 -> A tamponuna uretti (deger=69, dolu=1/5)
+[t=5683ms] C8, A kilidini birakti
+[t=5683ms] C9 <- A tamponundan oge tuketildi (deger=69, dolu=0/5)
+[t=5683ms] C9, A kilidini birakti
+[t=5690ms] C10, A kilidini aldi
+[t=5691ms] C1, A kilidini aldi
+[t=5692ms] C5, B kilidini aldi
+[t=5693ms] C2, A kilidini aldi
+[t=5693ms] C8, B kilidini aldi
+[t=5694ms] C9, A kilidini aldi
+[t=5778ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=5779ms] P1, A kilidini aldi
+[t=5780ms] P1 -> A tamponuna oge uretildi (deger=70, dolu=1/5)
+[t=5780ms] P1, A kilidini birakti
+[t=5780ms] C10 <- A tamponundan oge tuketildi (deger=70, dolu=0/5)
+[t=5780ms] C10, A kilidini birakti
+[t=5780ms] P2, A kilidini aldi
+[t=5780ms] P2 -> A tamponuna oge uretildi (deger=71, dolu=1/5)
+[t=5781ms] P2, A kilidini birakti
+[t=5781ms] C1 <- A tamponundan tuketti (deger=71, dolu=0/5)
+[t=5781ms] C1, A kilidini birakti
+[t=5781ms] C1, B kilidini aldi
+[t=5784ms] C1 -> B tamponuna uretti (deger=71, dolu=1/5)
+[t=5784ms] C1, B kilidini birakti
+[t=5784ms] C7 <- B tamponundan tuketti (deger=71, dolu=0/5)
+[t=5784ms] C7, B kilidini birakti
+[t=5784ms] C7, A kilidini aldi
+[t=5784ms] C7 -> A tamponuna uretti (deger=71, dolu=1/5)
+[t=5784ms] C7, A kilidini birakti
+[t=5785ms] C2 <- A tamponundan tuketti (deger=71, dolu=0/5)
+[t=5785ms] C2, A kilidini birakti
+[t=5785ms] C2, B kilidini aldi
+[t=5785ms] C2 -> B tamponuna uretti (deger=71, dolu=1/5)
+[t=5785ms] C2, B kilidini birakti
+[t=5785ms] C6 <- B tamponundan tuketti (deger=71, dolu=0/5)
+[t=5786ms] C6, B kilidini birakti
+[t=5786ms] C6, A kilidini aldi
+[t=5786ms] C6 -> A tamponuna uretti (deger=71, dolu=1/5)
+[t=5786ms] C6, A kilidini birakti
+[t=5786ms] C9 <- A tamponundan oge tuketildi (deger=71, dolu=0/5)
+[t=5786ms] C9, A kilidini birakti
+[t=5790ms] C10, A kilidini aldi
+[t=5794ms] C1, A kilidini aldi
+[t=5795ms] C7, B kilidini aldi
+[t=5796ms] C2, A kilidini aldi
+[t=5796ms] C6, B kilidini aldi
+[t=5796ms] C9, A kilidini aldi
+[t=5878ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=5880ms] P1, A kilidini aldi
+[t=5880ms] P1 -> A tamponuna oge uretildi (deger=72, dolu=1/5)
+[t=5880ms] P1, A kilidini birakti
+[t=5880ms] C10 <- A tamponundan oge tuketildi (deger=72, dolu=0/5)
+[t=5881ms] C10, A kilidini birakti
+[t=5881ms] P2, A kilidini aldi
+[t=5881ms] P2 -> A tamponuna oge uretildi (deger=73, dolu=1/5)
+[t=5881ms] P2, A kilidini birakti
+[t=5882ms] C1 <- A tamponundan tuketti (deger=73, dolu=0/5)
+[t=5882ms] C1, A kilidini birakti
+[t=5882ms] C1, B kilidini aldi
+[t=5882ms] C1 -> B tamponuna uretti (deger=73, dolu=1/5)
+[t=5882ms] C1, B kilidini birakti
+[t=5882ms] C5 <- B tamponundan tuketti (deger=73, dolu=0/5)
+[t=5882ms] C5, B kilidini birakti
+[t=5882ms] C5, A kilidini aldi
+[t=5882ms] C5 -> A tamponuna uretti (deger=73, dolu=1/5)
+[t=5882ms] C5, A kilidini birakti
+[t=5883ms] C2 <- A tamponundan tuketti (deger=73, dolu=0/5)
+[t=5883ms] C2, A kilidini birakti
+[t=5883ms] C2, B kilidini aldi
+[t=5883ms] C2 -> B tamponuna uretti (deger=73, dolu=1/5)
+[t=5883ms] C2, B kilidini birakti
+[t=5883ms] C8 <- B tamponundan tuketti (deger=73, dolu=0/5)
+[t=5883ms] C8, B kilidini birakti
+[t=5883ms] C8, A kilidini aldi
+[t=5883ms] C8 -> A tamponuna uretti (deger=73, dolu=1/5)
+[t=5883ms] C8, A kilidini birakti
+[t=5884ms] C9 <- A tamponundan oge tuketildi (deger=73, dolu=0/5)
+[t=5884ms] C9, A kilidini birakti
+[t=5891ms] C10, A kilidini aldi
+[t=5892ms] C1, A kilidini aldi
+[t=5893ms] C5, B kilidini aldi
+[t=5893ms] C2, A kilidini aldi
+[t=5894ms] C8, B kilidini aldi
+[t=5894ms] C9, A kilidini aldi
+[t=5979ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C2(bekliyor:A) -> C1 (kurtarma: C2)
+[t=5981ms] P1, A kilidini aldi
+[t=5981ms] P1 -> A tamponuna oge uretildi (deger=74, dolu=1/5)
+[t=5981ms] P1, A kilidini birakti
+[t=5981ms] C10 <- A tamponundan oge tuketildi (deger=74, dolu=0/5)
+[t=5981ms] C10, A kilidini birakti
+[t=5982ms] P2, A kilidini aldi
+[t=5982ms] P2 -> A tamponuna oge uretildi (deger=75, dolu=1/5)
+[t=5982ms] P2, A kilidini birakti
+[t=5982ms] C1 <- A tamponundan tuketti (deger=75, dolu=0/5)
+[t=5982ms] C1, A kilidini birakti
+[t=5982ms] C1, B kilidini aldi
+[t=5983ms] C1 -> B tamponuna uretti (deger=75, dolu=1/5)
+[t=5983ms] C1, B kilidini birakti
+[t=5983ms] C7 <- B tamponundan tuketti (deger=75, dolu=0/5)
+[t=5983ms] C7, B kilidini birakti
+[t=5983ms] C7, A kilidini aldi
+[t=5983ms] C7 -> A tamponuna uretti (deger=75, dolu=1/5)
+[t=5983ms] C7, A kilidini birakti
+[t=5984ms] C2 <- A tamponundan tuketti (deger=75, dolu=0/5)
+[t=5984ms] C2, A kilidini birakti
+[t=5984ms] C2, B kilidini aldi
+[t=5984ms] C2 -> B tamponuna uretti (deger=75, dolu=1/5)
+[t=5984ms] C2, B kilidini birakti
+[t=5984ms] C6 <- B tamponundan tuketti (deger=75, dolu=0/5)
+[t=5985ms] C6, B kilidini birakti
+[t=5985ms] C6, A kilidini aldi
+[t=5985ms] C6 -> A tamponuna uretti (deger=75, dolu=1/5)
+[t=5985ms] C6, A kilidini birakti
+[t=5985ms] C9 <- A tamponundan oge tuketildi (deger=75, dolu=0/5)
+[t=5985ms] C9, A kilidini birakti
+[t=5992ms] C10, A kilidini aldi
+[t=5995ms] Donusturucu C2 sonlandi (tuketilen=38, uretilen=38)
+[t=5994ms] C7, B kilidini aldi
+[t=5995ms] C6, B kilidini aldi
+[t=5995ms] C9, A kilidini aldi
+[t=5996ms] C1, A kilidini aldi
+[t=6079ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C9(bekliyor:A) -> C1 (kurtarma: C9)
+[t=6081ms] P1, A kilidini aldi
+[t=6082ms] P1 -> A tamponuna oge uretildi (deger=76, dolu=1/5)
+[t=6082ms] P1, A kilidini birakti
+[t=6082ms] C10 <- A tamponundan oge tuketildi (deger=76, dolu=0/5)
+[t=6082ms] C10, A kilidini birakti
+[t=6083ms] P2, A kilidini aldi
+[t=6083ms] P2 -> A tamponuna oge uretildi (deger=77, dolu=1/5)
+[t=6083ms] P2, A kilidini birakti
+[t=6083ms] C9 <- A tamponundan oge tuketildi (deger=77, dolu=0/5)
+[t=6083ms] C9, A kilidini birakti
+[t=6093ms] C10, A kilidini aldi
+[t=6093ms] C9, A kilidini aldi
+[t=6180ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C9(bekliyor:A) -> C1 (kurtarma: C9)
+[t=6182ms] P1, A kilidini aldi
+[t=6182ms] P1 -> A tamponuna oge uretildi (deger=78, dolu=1/5)
+[t=6183ms] P1, A kilidini birakti
+[t=6183ms] C1 <- A tamponundan tuketti (deger=78, dolu=0/5)
+[t=6183ms] C1, A kilidini birakti
+[t=6183ms] C1, B kilidini aldi
+[t=6183ms] C1 -> B tamponuna uretti (deger=78, dolu=1/5)
+[t=6183ms] P2, A kilidini aldi
+[t=6183ms] P2 -> A tamponuna oge uretildi (deger=79, dolu=1/5)
+[t=6184ms] P2, A kilidini birakti
+[t=6183ms] C1, B kilidini birakti
+[t=6184ms] C10 <- A tamponundan oge tuketildi (deger=79, dolu=0/5)
+[t=6185ms] C10, A kilidini birakti
+[t=6184ms] C7 <- B tamponundan tuketti (deger=78, dolu=0/5)
+[t=6185ms] C7, B kilidini birakti
+[t=6185ms] C7, A kilidini aldi
+[t=6185ms] C7 -> A tamponuna uretti (deger=78, dolu=1/5)
+[t=6186ms] C7, A kilidini birakti
+[t=6186ms] C9 <- A tamponundan oge tuketildi (deger=78, dolu=0/5)
+[t=6186ms] C9, A kilidini birakti
+[t=6195ms] C1, A kilidini aldi
+[t=6195ms] C10, A kilidini aldi
+[t=6196ms] C7, B kilidini aldi
+[t=6196ms] C9, A kilidini aldi
+[t=6280ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C9(bekliyor:A) -> C1 (kurtarma: C9)
+[t=6283ms] P1, A kilidini aldi
+[t=6283ms] P1 -> A tamponuna oge uretildi (deger=80, dolu=1/5)
+[t=6283ms] P1, A kilidini birakti
+[t=6283ms] C1 <- A tamponundan tuketti (deger=80, dolu=0/5)
+[t=6284ms] C1, A kilidini birakti
+[t=6284ms] C1, B kilidini aldi
+[t=6284ms] C1 -> B tamponuna uretti (deger=80, dolu=1/5)
+[t=6284ms] C1, B kilidini birakti
+[t=6284ms] C5 <- B tamponundan tuketti (deger=80, dolu=0/5)
+[t=6285ms] C5, B kilidini birakti
+[t=6284ms] P2, A kilidini aldi
+[t=6285ms] P2 -> A tamponuna oge uretildi (deger=81, dolu=1/5)
+[t=6285ms] P2, A kilidini birakti
+[t=6286ms] C10 <- A tamponundan oge tuketildi (deger=81, dolu=0/5)
+[t=6286ms] C10, A kilidini birakti
+[t=6287ms] C5, A kilidini aldi
+[t=6287ms] C5 -> A tamponuna uretti (deger=80, dolu=1/5)
+[t=6288ms] C5, A kilidini birakti
+[t=6288ms] C9 <- A tamponundan oge tuketildi (deger=80, dolu=0/5)
+[t=6288ms] C9, A kilidini birakti
+[t=6295ms] C1, A kilidini aldi
+[t=6296ms] C10, A kilidini aldi
+[t=6298ms] C5, B kilidini aldi
+[t=6298ms] C9, A kilidini aldi
+[t=6381ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C9(bekliyor:A) -> C1 (kurtarma: C9)
+[t=6384ms] P1, A kilidini aldi
+[t=6384ms] P1 -> A tamponuna oge uretildi (deger=82, dolu=1/5)
+[t=6384ms] P1, A kilidini birakti
+[t=6384ms] C1 <- A tamponundan tuketti (deger=82, dolu=0/5)
+[t=6384ms] C1, A kilidini birakti
+[t=6384ms] C1, B kilidini aldi
+[t=6384ms] C1 -> B tamponuna uretti (deger=82, dolu=1/5)
+[t=6385ms] C1, B kilidini birakti
+[t=6385ms] C6 <- B tamponundan tuketti (deger=82, dolu=0/5)
+[t=6385ms] C6, B kilidini birakti
+[t=6385ms] C6, A kilidini aldi
+[t=6385ms] C6 -> A tamponuna uretti (deger=82, dolu=1/5)
+[t=6385ms] C6, A kilidini birakti
+[t=6386ms] C10 <- A tamponundan oge tuketildi (deger=82, dolu=0/5)
+[t=6386ms] C10, A kilidini birakti
+[t=6386ms] P2, A kilidini aldi
+[t=6386ms] P2 -> A tamponuna oge uretildi (deger=83, dolu=1/5)
+[t=6386ms] P2, A kilidini birakti
+[t=6386ms] C9 <- A tamponundan oge tuketildi (deger=83, dolu=0/5)
+[t=6386ms] C9, A kilidini birakti
+[t=6395ms] C1, A kilidini aldi
+[t=6396ms] C6, B kilidini aldi
+[t=6396ms] C10, A kilidini aldi
+[t=6397ms] Tuketici C9 sonlandi (tuketilen=42)
+[t=6481ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C10(bekliyor:A) -> C1 (kurtarma: C10)
+[t=6481ms] [BLOKE UYARISI] C3, B kaynagi icin 1084 ms'dir bekliyor
+[t=6484ms] P1, A kilidini aldi
+[t=6484ms] P1 -> A tamponuna oge uretildi (deger=84, dolu=1/5)
+[t=6485ms] P1, A kilidini birakti
+[t=6485ms] C1 <- A tamponundan tuketti (deger=84, dolu=0/5)
+[t=6485ms] C1, A kilidini birakti
+[t=6485ms] C1, B kilidini aldi
+[t=6485ms] C1 -> B tamponuna uretti (deger=84, dolu=1/5)
+[t=6485ms] C1, B kilidini birakti
+[t=6485ms] C8 <- B tamponundan tuketti (deger=84, dolu=0/5)
+[t=6485ms] C8, B kilidini birakti
+[t=6485ms] C8, A kilidini aldi
+[t=6486ms] C8 -> A tamponuna uretti (deger=84, dolu=1/5)
+[t=6486ms] C8, A kilidini birakti
+[t=6486ms] C10 <- A tamponundan oge tuketildi (deger=84, dolu=0/5)
+[t=6486ms] C10, A kilidini birakti
+[t=6486ms] P2, A kilidini aldi
+[t=6487ms] P2 -> A tamponuna oge uretildi (deger=85, dolu=1/5)
+[t=6487ms] P2, A kilidini birakti
+[t=6496ms] C1, A kilidini aldi
+[t=6496ms] C1 <- A tamponundan tuketti (deger=85, dolu=0/5)
+[t=6496ms] C1, A kilidini birakti
+[t=6496ms] C1, B kilidini aldi
+[t=6496ms] C1 -> B tamponuna uretti (deger=85, dolu=1/5)
+[t=6496ms] C1, B kilidini birakti
+[t=6496ms] C5 <- B tamponundan tuketti (deger=85, dolu=0/5)
+[t=6496ms] C5, B kilidini birakti
+[t=6496ms] C5, A kilidini aldi
+[t=6496ms] C5 -> A tamponuna uretti (deger=85, dolu=1/5)
+[t=6496ms] C5, A kilidini birakti
+[t=6496ms] C10, A kilidini aldi
+[t=6497ms] C10 <- A tamponundan oge tuketildi (deger=85, dolu=0/5)
+[t=6497ms] C10, A kilidini birakti
+[t=6498ms] C8, B kilidini aldi
+[t=6506ms] C1, A kilidini aldi
+[t=6507ms] C5, B kilidini aldi
+[t=6507ms] C10, A kilidini aldi
+[t=6582ms] [DEADLOCK TESPIT] Dongusel bekleme! C1(bekliyor:A) -> C10(bekliyor:A) -> C1 (kurtarma: C10)
+[t=6585ms] P1, A kilidini aldi
+[t=6585ms] P1 -> A tamponuna oge uretildi (deger=86, dolu=1/5)
+[t=6585ms] P1, A kilidini birakti
+[t=6585ms] C1 <- A tamponundan tuketti (deger=86, dolu=0/5)
+[t=6586ms] C1, A kilidini birakti
+[t=6586ms] C1, B kilidini aldi
+[t=6586ms] C1 -> B tamponuna uretti (deger=86, dolu=1/5)
+[t=6586ms] C1, B kilidini birakti
+[t=6587ms] C6 <- B tamponundan tuketti (deger=86, dolu=0/5)
+[t=6587ms] C6, B kilidini birakti
+[t=6587ms] C6, A kilidini aldi
+[t=6587ms] C6 -> A tamponuna uretti (deger=86, dolu=1/5)
+[t=6587ms] C6, A kilidini birakti
+[t=6587ms] C10 <- A tamponundan oge tuketildi (deger=86, dolu=0/5)
+[t=6587ms] C10, A kilidini birakti
+[t=6588ms] P2, A kilidini aldi
+[t=6588ms] P2 -> A tamponuna oge uretildi (deger=87, dolu=1/5)
+[t=6588ms] P2, A kilidini birakti
+[t=6597ms] C1, A kilidini aldi
+[t=6597ms] C1 <- A tamponundan tuketti (deger=87, dolu=0/5)
+[t=6597ms] C1, A kilidini birakti
+[t=6597ms] C1, B kilidini aldi
+[t=6597ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=6597ms] C1, B kilidini birakti
+[t=6597ms] C7 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=6598ms] C7, B kilidini birakti
+[t=6598ms] C7, A kilidini aldi
+[t=6598ms] C7 -> A tamponuna uretti (deger=87, dolu=1/5)
+[t=6598ms] C7, A kilidini birakti
+[t=6598ms] Tuketici C10 sonlandi (tuketilen=44)
+[t=6599ms] C6, B kilidini aldi
+[t=6608ms] C1, A kilidini aldi
+[t=6608ms] C1 <- A tamponundan tuketti (deger=87, dolu=0/5)
+[t=6608ms] C1, A kilidini birakti
+[t=6608ms] C1, B kilidini aldi
+[t=6608ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=6608ms] C1, B kilidini birakti
+[t=6608ms] C4 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=6608ms] C4, B kilidini birakti
+[t=6608ms] C4, A kilidini aldi
+[t=6609ms] C4 -> A tamponuna uretti (deger=87, dolu=1/5)
+[t=6609ms] C7, B kilidini aldi
+[t=6609ms] C4, A kilidini birakti
+[t=6618ms] C1, A kilidini aldi
+[t=6619ms] C1 <- A tamponundan tuketti (deger=87, dolu=0/5)
+[t=6619ms] C1, A kilidini birakti
+[t=6619ms] C1, B kilidini aldi
+[t=6619ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=6619ms] C1, B kilidini birakti
+[t=6619ms] C8 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=6620ms] C8, B kilidini birakti
+[t=6620ms] C8, A kilidini aldi
+[t=6620ms] C8 -> A tamponuna uretti (deger=87, dolu=1/5)
+[t=6623ms] C8, A kilidini birakti
+[t=6621ms] C4, B kilidini aldi
+[t=6629ms] C1, A kilidini aldi
+[t=6630ms] C1 <- A tamponundan tuketti (deger=87, dolu=0/5)
+[t=6630ms] C1, A kilidini birakti
+[t=6630ms] C1, B kilidini aldi
+[t=6630ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=6630ms] C1, B kilidini birakti
+[t=6630ms] C5 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=6631ms] C5, B kilidini birakti
+[t=6631ms] C5, A kilidini aldi
+[t=6631ms] C5 -> A tamponuna uretti (deger=87, dolu=1/5)
+[t=6631ms] C5, A kilidini birakti
+[t=6633ms] C8, B kilidini aldi
+[t=6641ms] C1, A kilidini aldi
+[t=6641ms] C1 <- A tamponundan tuketti (deger=87, dolu=0/5)
+[t=6641ms] C1, A kilidini birakti
+[t=6641ms] C1, B kilidini aldi
+[t=6641ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=6641ms] C1, B kilidini birakti
+[t=6641ms] C6 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=6641ms] C6, B kilidini birakti
+[t=6641ms] C6, A kilidini aldi
+[t=6641ms] C6 -> A tamponuna uretti (deger=87, dolu=1/5)
+[t=6641ms] C6, A kilidini birakti
+[t=6642ms] C5, B kilidini aldi
+[t=6651ms] C1, A kilidini aldi
+[t=6652ms] C1 <- A tamponundan tuketti (deger=87, dolu=0/5)
+[t=6652ms] C1, A kilidini birakti
+[t=6652ms] C6, B kilidini aldi
+[t=6653ms] C1, B kilidini aldi
+[t=6653ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=6653ms] C1, B kilidini birakti
+[t=6654ms] C3 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=6654ms] C3, B kilidini birakti
+[t=6654ms] C3, A kilidini aldi
+[t=6654ms] C3 -> A tamponuna uretti (deger=87, dolu=1/5)
+[t=6655ms] C3, A kilidini birakti
+[t=6664ms] C1, A kilidini aldi
+[t=6664ms] C1 <- A tamponundan tuketti (deger=87, dolu=0/5)
+[t=6664ms] C1, A kilidini birakti
+[t=6664ms] C1, B kilidini aldi
+[t=6664ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=6665ms] C1, B kilidini birakti
+[t=6665ms] C7 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=6665ms] C7, B kilidini birakti
+[t=6665ms] C7, A kilidini aldi
+[t=6665ms] C7 -> A tamponuna uretti (deger=87, dolu=1/5)
+[t=6665ms] C7, A kilidini birakti
+[t=6665ms] C3, B kilidini aldi
+[t=6675ms] C1, A kilidini aldi
+[t=6675ms] C1 <- A tamponundan tuketti (deger=87, dolu=0/5)
+[t=6675ms] C1, A kilidini birakti
+[t=6675ms] C1, B kilidini aldi
+[t=6675ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=6676ms] C1, B kilidini birakti
+[t=6676ms] C4 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=6676ms] C4, B kilidini birakti
+[t=6676ms] C4, A kilidini aldi
+[t=6676ms] C4 -> A tamponuna uretti (deger=87, dolu=1/5)
+[t=6676ms] C4, A kilidini birakti
+[t=6677ms] C7, B kilidini aldi
+[t=6682ms] [DEADLOCK TESPIT] Dongusel bekleme! C3(bekliyor:B) -> C5(bekliyor:B) -> C3 (kurtarma: C5)
+[t=6686ms] P1, A kilidini aldi
+[t=6686ms] P1 -> A tamponuna oge uretildi (deger=88, dolu=2/5)
+[t=6686ms] P1, A kilidini birakti
+[t=6686ms] C1, A kilidini aldi
+[t=6686ms] C1 <- A tamponundan tuketti (deger=87, dolu=1/5)
+[t=6687ms] C1, A kilidini birakti
+[t=6687ms] C1, B kilidini aldi
+[t=6687ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=6687ms] C1, B kilidini birakti
+[t=6687ms] C8 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=6687ms] C8, B kilidini birakti
+[t=6687ms] C8, A kilidini aldi
+[t=6687ms] C8 -> A tamponuna uretti (deger=87, dolu=2/5)
+[t=6687ms] C8, A kilidini birakti
+[t=6688ms] C4, B kilidini aldi
+[t=6689ms] P2, A kilidini aldi
+[t=6689ms] P2 -> A tamponuna oge uretildi (deger=89, dolu=3/5)
+[t=6689ms] P2, A kilidini birakti
+[t=6697ms] C1, A kilidini aldi
+[t=6697ms] C1 <- A tamponundan tuketti (deger=88, dolu=2/5)
+[t=6697ms] C1, A kilidini birakti
+[t=6697ms] C1, B kilidini aldi
+[t=6697ms] C1 -> B tamponuna uretti (deger=88, dolu=1/5)
+[t=6697ms] C1, B kilidini birakti
+[t=6697ms] C5 <- B tamponundan tuketti (deger=88, dolu=0/5)
+[t=6698ms] C5, B kilidini birakti
+[t=6698ms] C5, A kilidini aldi
+[t=6698ms] C5 -> A tamponuna uretti (deger=88, dolu=3/5)
+[t=6698ms] C5, A kilidini birakti
+[t=6698ms] C8, B kilidini aldi
+[t=6708ms] C1, A kilidini aldi
+[t=6708ms] C1 <- A tamponundan tuketti (deger=87, dolu=2/5)
+[t=6708ms] C1, A kilidini birakti
+[t=6708ms] C1, B kilidini aldi
+[t=6708ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=6710ms] C1, B kilidini birakti
+[t=6708ms] Donusturucu C5 sonlandi (tuketilen=22, uretilen=22)
+[t=6710ms] C6 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=6710ms] C6, B kilidini birakti
+[t=6710ms] C6, A kilidini aldi
+[t=6710ms] C6 -> A tamponuna uretti (deger=87, dolu=3/5)
+[t=6710ms] C6, A kilidini birakti
+[t=6720ms] C1, A kilidini aldi
+[t=6720ms] C1 <- A tamponundan tuketti (deger=89, dolu=2/5)
+[t=6720ms] C1, A kilidini birakti
+[t=6720ms] C1, B kilidini aldi
+[t=6720ms] C1 -> B tamponuna uretti (deger=89, dolu=1/5)
+[t=6720ms] C1, B kilidini birakti
+[t=6720ms] C6, B kilidini aldi
+[t=6721ms] C6 <- B tamponundan tuketti (deger=89, dolu=0/5)
+[t=6721ms] C6, B kilidini birakti
+[t=6721ms] C6, A kilidini aldi
+[t=6721ms] C6 -> A tamponuna uretti (deger=89, dolu=3/5)
+[t=6721ms] C6, A kilidini birakti
+[t=6731ms] C1, A kilidini aldi
+[t=6731ms] C1 <- A tamponundan tuketti (deger=88, dolu=2/5)
+[t=6731ms] C1, A kilidini birakti
+[t=6731ms] C1, B kilidini aldi
+[t=6731ms] C1 -> B tamponuna uretti (deger=88, dolu=1/5)
+[t=6731ms] C1, B kilidini birakti
+[t=6731ms] C7 <- B tamponundan tuketti (deger=88, dolu=0/5)
+[t=6731ms] C7, B kilidini birakti
+[t=6731ms] C7, A kilidini aldi
+[t=6731ms] C7 -> A tamponuna uretti (deger=88, dolu=3/5)
+[t=6731ms] C7, A kilidini birakti
+[t=6732ms] C6, B kilidini aldi
+[t=6741ms] C1, A kilidini aldi
+[t=6741ms] C1 <- A tamponundan tuketti (deger=87, dolu=2/5)
+[t=6741ms] C1, A kilidini birakti
+[t=6741ms] C1, B kilidini aldi
+[t=6741ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=6742ms] C1, B kilidini birakti
+[t=6742ms] C7, B kilidini aldi
+[t=6742ms] C7 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=6742ms] C7, B kilidini birakti
+[t=6742ms] C7, A kilidini aldi
+[t=6742ms] C7 -> A tamponuna uretti (deger=87, dolu=3/5)
+[t=6742ms] C7, A kilidini birakti
+[t=6752ms] C1, A kilidini aldi
+[t=6752ms] C1 <- A tamponundan tuketti (deger=89, dolu=2/5)
+[t=6752ms] C1, A kilidini birakti
+[t=6752ms] C1, B kilidini aldi
+[t=6752ms] C1 -> B tamponuna uretti (deger=89, dolu=1/5)
+[t=6752ms] C1, B kilidini birakti
+[t=6752ms] C8 <- B tamponundan tuketti (deger=89, dolu=0/5)
+[t=6753ms] C8, B kilidini birakti
+[t=6753ms] C8, A kilidini aldi
+[t=6753ms] C8 -> A tamponuna uretti (deger=89, dolu=3/5)
+[t=6753ms] C8, A kilidini birakti
+[t=6754ms] C7, B kilidini aldi
+[t=6763ms] C1, A kilidini aldi
+[t=6763ms] C1 <- A tamponundan tuketti (deger=88, dolu=2/5)
+[t=6763ms] C1, A kilidini birakti
+[t=6763ms] C1, B kilidini aldi
+[t=6763ms] C1 -> B tamponuna uretti (deger=88, dolu=1/5)
+[t=6763ms] C1, B kilidini birakti
+[t=6763ms] C3 <- B tamponundan tuketti (deger=88, dolu=0/5)
+[t=6763ms] C3, B kilidini birakti
+[t=6763ms] C3, A kilidini aldi
+[t=6763ms] C3 -> A tamponuna uretti (deger=88, dolu=3/5)
+[t=6763ms] C3, A kilidini birakti
+[t=6764ms] C8, B kilidini aldi
+[t=6773ms] C1, A kilidini aldi
+[t=6773ms] C1 <- A tamponundan tuketti (deger=87, dolu=2/5)
+[t=6773ms] C1, A kilidini birakti
+[t=6773ms] C1, B kilidini aldi
+[t=6773ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=6773ms] C1, B kilidini birakti
+[t=6774ms] C6 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=6774ms] C6, B kilidini birakti
+[t=6774ms] C6, A kilidini aldi
+[t=6774ms] C6 -> A tamponuna uretti (deger=87, dolu=3/5)
+[t=6774ms] C6, A kilidini birakti
+[t=6775ms] C3, B kilidini aldi
+[t=6783ms] [DEADLOCK TESPIT] Dongusel bekleme! C3(bekliyor:B) -> C4(bekliyor:B) -> C3 (kurtarma: C4)
+[t=6784ms] C1, A kilidini aldi
+[t=6784ms] C1 <- A tamponundan tuketti (deger=89, dolu=2/5)
+[t=6784ms] C1, A kilidini birakti
+[t=6784ms] C1, B kilidini aldi
+[t=6784ms] C1 -> B tamponuna uretti (deger=89, dolu=1/5)
+[t=6784ms] C1, B kilidini birakti
+[t=6784ms] C6, B kilidini aldi
+[t=6784ms] C6 <- B tamponundan tuketti (deger=89, dolu=0/5)
+[t=6784ms] C6, B kilidini birakti
+[t=6784ms] C6, A kilidini aldi
+[t=6784ms] C6 -> A tamponuna uretti (deger=89, dolu=3/5)
+[t=6784ms] C6, A kilidini birakti
+[t=6787ms] P1, A kilidini aldi
+[t=6787ms] P1 -> A tamponuna oge uretildi (deger=90, dolu=4/5)
+[t=6787ms] P1, A kilidini birakti
+[t=6789ms] P2, A kilidini aldi
+[t=6789ms] P2 -> A tamponuna oge uretildi (deger=91, dolu=5/5)
+[t=6791ms] P2, A kilidini birakti
+[t=6794ms] C1, A kilidini aldi
+[t=6794ms] C1 <- A tamponundan tuketti (deger=88, dolu=4/5)
+[t=6794ms] C1, A kilidini birakti
+[t=6794ms] C1, B kilidini aldi
+[t=6794ms] C1 -> B tamponuna uretti (deger=88, dolu=1/5)
+[t=6794ms] C1, B kilidini birakti
+[t=6794ms] C7 <- B tamponundan tuketti (deger=88, dolu=0/5)
+[t=6795ms] C7, B kilidini birakti
+[t=6795ms] C7, A kilidini aldi
+[t=6795ms] C7 -> A tamponuna uretti (deger=88, dolu=5/5)
+[t=6795ms] C7, A kilidini birakti
+[t=6795ms] C6, B kilidini aldi
+[t=6805ms] C1, A kilidini aldi
+[t=6805ms] C1 <- A tamponundan tuketti (deger=87, dolu=4/5)
+[t=6805ms] C7, B kilidini aldi
+[t=6805ms] C1, A kilidini birakti
+[t=6805ms] C1, B kilidini aldi
+[t=6805ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=6805ms] C1, B kilidini birakti
+[t=6805ms] C8 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=6806ms] C8, B kilidini birakti
+[t=6806ms] C8, A kilidini aldi
+[t=6806ms] C8 -> A tamponuna uretti (deger=87, dolu=5/5)
+[t=6806ms] C8, A kilidini birakti
+[t=6816ms] C1, A kilidini aldi
+[t=6816ms] C1 <- A tamponundan tuketti (deger=89, dolu=4/5)
+[t=6816ms] C1, A kilidini birakti
+[t=6816ms] C1, B kilidini aldi
+[t=6816ms] C1 -> B tamponuna uretti (deger=89, dolu=1/5)
+[t=6816ms] C1, B kilidini birakti
+[t=6816ms] C3 <- B tamponundan tuketti (deger=89, dolu=0/5)
+[t=6816ms] C3, B kilidini birakti
+[t=6816ms] C3, A kilidini aldi
+[t=6816ms] C3 -> A tamponuna uretti (deger=89, dolu=5/5)
+[t=6816ms] C3, A kilidini birakti
+[t=6817ms] C8, B kilidini aldi
+[t=6826ms] C1, A kilidini aldi
+[t=6826ms] C1 <- A tamponundan tuketti (deger=90, dolu=4/5)
+[t=6826ms] C1, A kilidini birakti
+[t=6826ms] C1, B kilidini aldi
+[t=6826ms] C1 -> B tamponuna uretti (deger=90, dolu=1/5)
+[t=6827ms] C1, B kilidini birakti
+[t=6827ms] C4 <- B tamponundan tuketti (deger=90, dolu=0/5)
+[t=6827ms] C4, B kilidini birakti
+[t=6827ms] C4, A kilidini aldi
+[t=6827ms] C4 -> A tamponuna uretti (deger=90, dolu=5/5)
+[t=6827ms] C4, A kilidini birakti
+[t=6828ms] C3, B kilidini aldi
+[t=6837ms] C1, A kilidini aldi
+[t=6837ms] C1 <- A tamponundan tuketti (deger=91, dolu=4/5)
+[t=6837ms] C1, A kilidini birakti
+[t=6837ms] C1, B kilidini aldi
+[t=6837ms] C1 -> B tamponuna uretti (deger=91, dolu=1/5)
+[t=6837ms] Donusturucu C4 sonlandi (tuketilen=18, uretilen=18)
+[t=6837ms] C1, B kilidini birakti
+[t=6838ms] C6 <- B tamponundan tuketti (deger=91, dolu=0/5)
+[t=6838ms] C6, B kilidini birakti
+[t=6838ms] C6, A kilidini aldi
+[t=6838ms] C6 -> A tamponuna uretti (deger=91, dolu=5/5)
+[t=6838ms] C6, A kilidini birakti
+[t=6848ms] C1, A kilidini aldi
+[t=6848ms] C1 <- A tamponundan tuketti (deger=88, dolu=4/5)
+[t=6848ms] C1, A kilidini birakti
+[t=6848ms] C6, B kilidini aldi
+[t=6849ms] C1, B kilidini aldi
+[t=6849ms] C1 -> B tamponuna uretti (deger=88, dolu=1/5)
+[t=6849ms] C1, B kilidini birakti
+[t=6849ms] C7 <- B tamponundan tuketti (deger=88, dolu=0/5)
+[t=6849ms] C7, B kilidini birakti
+[t=6850ms] C7, A kilidini aldi
+[t=6850ms] C7 -> A tamponuna uretti (deger=88, dolu=5/5)
+[t=6850ms] C7, A kilidini birakti
+[t=6860ms] C1, A kilidini aldi
+[t=6860ms] C1 <- A tamponundan tuketti (deger=87, dolu=4/5)
+[t=6860ms] C1, A kilidini birakti
+[t=6860ms] C1, B kilidini aldi
+[t=6860ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=6860ms] C1, B kilidini birakti
+[t=6860ms] C8 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=6860ms] C8, B kilidini birakti
+[t=6860ms] C8, A kilidini aldi
+[t=6860ms] C8 -> A tamponuna uretti (deger=87, dolu=5/5)
+[t=6860ms] C8, A kilidini birakti
+[t=6860ms] C7, B kilidini aldi
+[t=6870ms] C1, A kilidini aldi
+[t=6870ms] C1 <- A tamponundan tuketti (deger=89, dolu=4/5)
+[t=6870ms] C1, A kilidini birakti
+[t=6870ms] C1, B kilidini aldi
+[t=6870ms] C1 -> B tamponuna uretti (deger=89, dolu=1/5)
+[t=6870ms] C1, B kilidini birakti
+[t=6870ms] C8, B kilidini aldi
+[t=6871ms] C8 <- B tamponundan tuketti (deger=89, dolu=0/5)
+[t=6871ms] C8, B kilidini birakti
+[t=6871ms] C8, A kilidini aldi
+[t=6871ms] C8 -> A tamponuna uretti (deger=89, dolu=5/5)
+[t=6871ms] C8, A kilidini birakti
+[t=6881ms] C1, A kilidini aldi
+[t=6881ms] C1 <- A tamponundan tuketti (deger=90, dolu=4/5)
+[t=6882ms] C1, A kilidini birakti
+[t=6881ms] C8, B kilidini aldi
+[t=6883ms] [DEADLOCK TESPIT] Dongusel bekleme! C3(bekliyor:B) -> C6(bekliyor:B) -> C3 (kurtarma: C6)
+[t=6884ms] C1, B kilidini aldi
+[t=6884ms] C1 -> B tamponuna uretti (deger=90, dolu=1/5)
+[t=6884ms] C1, B kilidini birakti
+[t=6884ms] C6 <- B tamponundan tuketti (deger=90, dolu=0/5)
+[t=6884ms] C6, B kilidini birakti
+[t=6884ms] C6, A kilidini aldi
+[t=6884ms] C6 -> A tamponuna uretti (deger=90, dolu=5/5)
+[t=6884ms] C6, A kilidini birakti
+[t=6887ms] P1, A kilidini aldi
+[t=6891ms] P2, A kilidini aldi
+[t=6894ms] C1, A kilidini aldi
+[t=6894ms] C1 <- A tamponundan tuketti (deger=91, dolu=4/5)
+[t=6894ms] C1, A kilidini birakti
+[t=6894ms] C6, B kilidini aldi
+[t=6895ms] P1 -> A tamponuna oge uretildi (deger=92, dolu=5/5)
+[t=6895ms] P1, A kilidini birakti
+[t=6896ms] C1, B kilidini aldi
+[t=6896ms] C1 -> B tamponuna uretti (deger=91, dolu=1/5)
+[t=6896ms] C1, B kilidini birakti
+[t=6896ms] C7 <- B tamponundan tuketti (deger=91, dolu=0/5)
+[t=6896ms] C7, B kilidini birakti
+[t=6896ms] C7, A kilidini aldi
+[t=6906ms] C1, A kilidini aldi
+[t=6907ms] C1 <- A tamponundan tuketti (deger=88, dolu=4/5)
+[t=6907ms] C1, A kilidini birakti
+[t=6907ms] C1, B kilidini aldi
+[t=6907ms] C1 -> B tamponuna uretti (deger=88, dolu=1/5)
+[t=6907ms] P2 -> A tamponuna oge uretildi (deger=93, dolu=5/5)
+[t=6907ms] P2, A kilidini birakti
+[t=6907ms] C1, B kilidini birakti
+[t=6907ms] C3 <- B tamponundan tuketti (deger=88, dolu=0/5)
+[t=6907ms] C3, B kilidini birakti
+[t=6908ms] C3, A kilidini aldi
+[t=6918ms] C1, A kilidini aldi
+[t=6918ms] C1 <- A tamponundan tuketti (deger=87, dolu=4/5)
+[t=6918ms] C1, A kilidini birakti
+[t=6918ms] C1, B kilidini aldi
+[t=6918ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=6918ms] C7 -> A tamponuna uretti (deger=91, dolu=5/5)
+[t=6918ms] C7, A kilidini birakti
+[t=6918ms] C1, B kilidini birakti
+[t=6919ms] C8 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=6919ms] C8, B kilidini birakti
+[t=6919ms] C8, A kilidini aldi
+[t=6929ms] C7, B kilidini aldi
+[t=6929ms] C1, A kilidini aldi
+[t=6929ms] C1 <- A tamponundan tuketti (deger=89, dolu=4/5)
+[t=6929ms] C1, A kilidini birakti
+[t=6929ms] C1, B kilidini aldi
+[t=6929ms] C1 -> B tamponuna uretti (deger=89, dolu=1/5)
+[t=6929ms] C3 -> A tamponuna uretti (deger=88, dolu=5/5)
+[t=6930ms] C3, A kilidini birakti
+[t=6930ms] C1, B kilidini birakti
+[t=6931ms] C6 <- B tamponundan tuketti (deger=89, dolu=0/5)
+[t=6931ms] C6, B kilidini birakti
+[t=6931ms] C6, A kilidini aldi
+[t=6940ms] C3, B kilidini aldi
+[t=6941ms] C1, A kilidini aldi
+[t=6941ms] C1 <- A tamponundan tuketti (deger=90, dolu=4/5)
+[t=6941ms] C1, A kilidini birakti
+[t=6941ms] C1, B kilidini aldi
+[t=6942ms] C1 -> B tamponuna uretti (deger=90, dolu=1/5)
+[t=6941ms] C8 -> A tamponuna uretti (deger=87, dolu=5/5)
+[t=6942ms] C8, A kilidini birakti
+[t=6942ms] C1, B kilidini birakti
+[t=6942ms] C7 <- B tamponundan tuketti (deger=90, dolu=0/5)
+[t=6942ms] C7, B kilidini birakti
+[t=6942ms] C7, A kilidini aldi
+[t=6952ms] C8, B kilidini aldi
+[t=6953ms] C1, A kilidini aldi
+[t=6953ms] C1 <- A tamponundan tuketti (deger=92, dolu=4/5)
+[t=6953ms] C1, A kilidini birakti
+[t=6953ms] C1, B kilidini aldi
+[t=6953ms] C1 -> B tamponuna uretti (deger=92, dolu=1/5)
+[t=6953ms] C6 -> A tamponuna uretti (deger=89, dolu=5/5)
+[t=6954ms] C1, B kilidini birakti
+[t=6954ms] C6, A kilidini birakti
+[t=6954ms] C3 <- B tamponundan tuketti (deger=92, dolu=0/5)
+[t=6954ms] C3, B kilidini birakti
+[t=6954ms] C3, A kilidini aldi
+[t=6964ms] C1, A kilidini aldi
+[t=6964ms] C1 <- A tamponundan tuketti (deger=93, dolu=4/5)
+[t=6964ms] C1, A kilidini birakti
+[t=6965ms] C1, B kilidini aldi
+[t=6965ms] C1 -> B tamponuna uretti (deger=93, dolu=1/5)
+[t=6965ms] Donusturucu C6 sonlandi (tuketilen=14, uretilen=14)
+[t=6965ms] C7 -> A tamponuna uretti (deger=90, dolu=5/5)
+[t=6965ms] C7, A kilidini birakti
+[t=6965ms] C1, B kilidini birakti
+[t=6966ms] C8 <- B tamponundan tuketti (deger=93, dolu=0/5)
+[t=6966ms] C8, B kilidini birakti
+[t=6966ms] C8, A kilidini aldi
+[t=6976ms] C7, B kilidini aldi
+[t=6976ms] C1, A kilidini aldi
+[t=6978ms] C1 <- A tamponundan tuketti (deger=91, dolu=4/5)
+[t=6978ms] C1, A kilidini birakti
+[t=6978ms] C1, B kilidini aldi
+[t=6978ms] C1 -> B tamponuna uretti (deger=91, dolu=1/5)
+[t=6978ms] C3 -> A tamponuna uretti (deger=92, dolu=5/5)
+[t=6979ms] C3, A kilidini birakti
+[t=6978ms] C1, B kilidini birakti
+[t=6979ms] C7 <- B tamponundan tuketti (deger=91, dolu=0/5)
+[t=6979ms] C7, B kilidini birakti
+[t=6979ms] C7, A kilidini aldi
+[t=6983ms] [DEADLOCK TESPIT] Dongusel bekleme! C7(bekliyor:A) -> C8(bekliyor:A) -> C7 (kurtarma: C8)
+[t=6989ms] C3, B kilidini aldi
+[t=6989ms] C1, A kilidini aldi
+[t=6989ms] C1 <- A tamponundan tuketti (deger=88, dolu=4/5)
+[t=6990ms] C1, A kilidini birakti
+[t=6990ms] C1, B kilidini aldi
+[t=6990ms] C1 -> B tamponuna uretti (deger=88, dolu=1/5)
+[t=6990ms] C8 -> A tamponuna uretti (deger=93, dolu=5/5)
+[t=6991ms] C8, A kilidini birakti
+[t=6990ms] C1, B kilidini birakti
+[t=6991ms] C3 <- B tamponundan tuketti (deger=88, dolu=0/5)
+[t=6991ms] C3, B kilidini birakti
+[t=6991ms] C3, A kilidini aldi
+[t=6995ms] P1, A kilidini aldi
+[t=7001ms] C8, B kilidini aldi
+[t=7001ms] C1, A kilidini aldi
+[t=7002ms] C1 <- A tamponundan tuketti (deger=87, dolu=4/5)
+[t=7002ms] C1, A kilidini birakti
+[t=7002ms] C1, B kilidini aldi
+[t=7002ms] C7 -> A tamponuna uretti (deger=91, dolu=5/5)
+[t=7003ms] C7, A kilidini birakti
+[t=7002ms] C1 -> B tamponuna uretti (deger=87, dolu=1/5)
+[t=7003ms] C1, B kilidini birakti
+[t=7003ms] C8 <- B tamponundan tuketti (deger=87, dolu=0/5)
+[t=7003ms] C8, B kilidini birakti
+[t=7003ms] C8, A kilidini aldi
+[t=7007ms] P2, A kilidini aldi
+[t=7013ms] C7, B kilidini aldi
+[t=7014ms] C1, A kilidini aldi
+[t=7014ms] C1 <- A tamponundan tuketti (deger=89, dolu=4/5)
+[t=7014ms] C1, A kilidini birakti
+[t=7014ms] C1, B kilidini aldi
+[t=7014ms] C1 -> B tamponuna uretti (deger=89, dolu=1/5)
+[t=7014ms] C3 -> A tamponuna uretti (deger=88, dolu=5/5)
+[t=7014ms] C3, A kilidini birakti
+[t=7014ms] C1, B kilidini birakti
+[t=7014ms] C7 <- B tamponundan tuketti (deger=89, dolu=0/5)
+[t=7014ms] C7, B kilidini birakti
+[t=7014ms] C7, A kilidini aldi
+[t=7024ms] C1, A kilidini aldi
+[t=7024ms] C1 <- A tamponundan tuketti (deger=90, dolu=4/5)
+[t=7024ms] C3, B kilidini aldi
+[t=7024ms] C1, A kilidini birakti
+[t=7024ms] C1, B kilidini aldi
+[t=7024ms] C1 -> B tamponuna uretti (deger=90, dolu=1/5)
+[t=7024ms] P1 -> A tamponuna oge uretildi (deger=94, dolu=5/5)
+[t=7025ms] P1, A kilidini birakti
+[t=7024ms] C1, B kilidini birakti
+[t=7025ms] C3 <- B tamponundan tuketti (deger=90, dolu=0/5)
+[t=7025ms] C3, B kilidini birakti
+[t=7025ms] C3, A kilidini aldi
+[t=7035ms] C1, A kilidini aldi
+[t=7035ms] C1 <- A tamponundan tuketti (deger=92, dolu=4/5)
+[t=7035ms] C1, A kilidini birakti
+[t=7035ms] C1, B kilidini aldi
+[t=7036ms] C1 -> B tamponuna uretti (deger=92, dolu=1/5)
+[t=7036ms] C1, B kilidini birakti
+[t=7036ms] C8 -> A tamponuna uretti (deger=87, dolu=5/5)
+[t=7036ms] C8, A kilidini birakti
+[t=7046ms] C1, A kilidini aldi
+[t=7047ms] C1 <- A tamponundan tuketti (deger=93, dolu=4/5)
+[t=7047ms] C1, A kilidini birakti
+[t=7046ms] C8, B kilidini aldi
+[t=7047ms] C8 <- B tamponundan tuketti (deger=92, dolu=0/5)
+[t=7047ms] C8, B kilidini birakti
+[t=7047ms] Donusturucu C8 sonlandi (tuketilen=29, uretilen=28)
+[t=7047ms] P2 -> A tamponuna oge uretildi (deger=95, dolu=5/5)
+[t=7048ms] P2, A kilidini birakti
+[t=7048ms] C1, B kilidini aldi
+[t=7048ms] C1 -> B tamponuna uretti (deger=93, dolu=1/5)
+[t=7048ms] C1, B kilidini birakti
+[t=7058ms] C1, A kilidini aldi
+[t=7059ms] C1 <- A tamponundan tuketti (deger=91, dolu=4/5)
+[t=7059ms] C1, A kilidini birakti
+[t=7059ms] C1, B kilidini aldi
+[t=7059ms] C1 -> B tamponuna uretti (deger=91, dolu=2/5)
+[t=7059ms] C1, B kilidini birakti
+[t=7059ms] C7 -> A tamponuna uretti (deger=89, dolu=5/5)
+[t=7059ms] C7, A kilidini birakti
+[t=7069ms] C1, A kilidini aldi
+[t=7069ms] C1 <- A tamponundan tuketti (deger=88, dolu=4/5)
+[t=7069ms] C7, B kilidini aldi
+[t=7069ms] C7 <- B tamponundan tuketti (deger=93, dolu=1/5)
+[t=7069ms] C7, B kilidini birakti
+[t=7069ms] C1, A kilidini birakti
+[t=7069ms] C1, B kilidini aldi
+[t=7069ms] C1 -> B tamponuna uretti (deger=88, dolu=2/5)
+[t=7071ms] C1, B kilidini birakti
+[t=7069ms] C3 -> A tamponuna uretti (deger=90, dolu=5/5)
+[t=7071ms] C3, A kilidini birakti
+[t=7072ms] C7, A kilidini aldi
+[t=7081ms] C1, A kilidini aldi
+[t=7081ms] C1 <- A tamponundan tuketti (deger=94, dolu=4/5)
+[t=7081ms] C3, B kilidini aldi
+[t=7082ms] C3 <- B tamponundan tuketti (deger=91, dolu=1/5)
+[t=7082ms] C3, B kilidini birakti
+[t=7081ms] C1, A kilidini birakti
+[t=7082ms] C1, B kilidini aldi
+[t=7082ms] C7 -> A tamponuna uretti (deger=93, dolu=5/5)
+[t=7082ms] C7, A kilidini birakti
+[t=7082ms] C1 -> B tamponuna uretti (deger=94, dolu=2/5)
+[t=7083ms] C1, B kilidini birakti
+[t=7083ms] C3, A kilidini aldi
+[t=7093ms] C7, B kilidini aldi
+[t=7093ms] C7 <- B tamponundan tuketti (deger=88, dolu=1/5)
+[t=7093ms] C7, B kilidini birakti
+[t=7093ms] C1, A kilidini aldi
+[t=7093ms] C1 <- A tamponundan tuketti (deger=87, dolu=4/5)
+[t=7093ms] C1, A kilidini birakti
+[t=7094ms] C1, B kilidini aldi
+[t=7094ms] C1 -> B tamponuna uretti (deger=87, dolu=2/5)
+[t=7094ms] C1, B kilidini birakti
+[t=7094ms] C3 -> A tamponuna uretti (deger=91, dolu=5/5)
+[t=7094ms] C3, A kilidini birakti
+[t=7094ms] C7, A kilidini aldi
+[t=7104ms] C1, A kilidini aldi
+[t=7104ms] C1 <- A tamponundan tuketti (deger=95, dolu=4/5)
+[t=7104ms] C3, B kilidini aldi
+[t=7104ms] C3 <- B tamponundan tuketti (deger=94, dolu=1/5)
+[t=7104ms] C3, B kilidini birakti
+[t=7104ms] C1, A kilidini birakti
+[t=7105ms] C1, B kilidini aldi
+[t=7105ms] C1 -> B tamponuna uretti (deger=95, dolu=2/5)
+[t=7105ms] C1, B kilidini birakti
+[t=7105ms] C7 -> A tamponuna uretti (deger=88, dolu=5/5)
+[t=7105ms] C7, A kilidini birakti
+[t=7106ms] C3, A kilidini aldi
+[t=7115ms] C7, B kilidini aldi
+[t=7115ms] C7 <- B tamponundan tuketti (deger=87, dolu=1/5)
+[t=7115ms] C7, B kilidini birakti
+[t=7115ms] C1, A kilidini aldi
+[t=7116ms] C1 <- A tamponundan tuketti (deger=89, dolu=4/5)
+[t=7116ms] C1, A kilidini birakti
+[t=7116ms] C1, B kilidini aldi
+[t=7116ms] C1 -> B tamponuna uretti (deger=89, dolu=2/5)
+[t=7116ms] C1, B kilidini birakti
+[t=7116ms] C3 -> A tamponuna uretti (deger=94, dolu=5/5)
+[t=7117ms] C3, A kilidini birakti
+[t=7118ms] C7, A kilidini aldi
+[t=7125ms] P1, A kilidini aldi
+[t=7127ms] C1, A kilidini aldi
+[t=7127ms] C1 <- A tamponundan tuketti (deger=90, dolu=4/5)
+[t=7127ms] C1, A kilidini birakti
+[t=7127ms] C3, B kilidini aldi
+[t=7128ms] C3 <- B tamponundan tuketti (deger=95, dolu=1/5)
+[t=7128ms] C3, B kilidini birakti
+[t=7128ms] C7 -> A tamponuna uretti (deger=87, dolu=5/5)
+[t=7128ms] C7, A kilidini birakti
+[t=7129ms] C1, B kilidini aldi
+[t=7129ms] C1 -> B tamponuna uretti (deger=90, dolu=2/5)
+[t=7129ms] C1, B kilidini birakti
+[t=7129ms] C3, A kilidini aldi
+[t=7138ms] C7, B kilidini aldi
+[t=7138ms] C7 <- B tamponundan tuketti (deger=89, dolu=1/5)
+[t=7138ms] C7, B kilidini birakti
+[t=7138ms] C7, A kilidini aldi
+[t=7139ms] C1, A kilidini aldi
+[t=7139ms] C1 <- A tamponundan tuketti (deger=93, dolu=4/5)
+[t=7139ms] C1, A kilidini birakti
+[t=7139ms] C1, B kilidini aldi
+[t=7140ms] C1 -> B tamponuna uretti (deger=93, dolu=2/5)
+[t=7140ms] C1, B kilidini birakti
+[t=7139ms] P1 -> A tamponuna oge uretildi (deger=96, dolu=5/5)
+[t=7140ms] P1, A kilidini birakti
+[t=7148ms] P2, A kilidini aldi
+[t=7150ms] C1, A kilidini aldi
+[t=7150ms] C1 <- A tamponundan tuketti (deger=91, dolu=4/5)
+[t=7150ms] C1, A kilidini birakti
+[t=7150ms] C1, B kilidini aldi
+[t=7150ms] C1 -> B tamponuna uretti (deger=91, dolu=3/5)
+[t=7150ms] C1, B kilidini birakti
+[t=7150ms] C3 -> A tamponuna uretti (deger=95, dolu=5/5)
+[t=7151ms] C3, A kilidini birakti
+[t=7161ms] C1, A kilidini aldi
+[t=7161ms] C1 <- A tamponundan tuketti (deger=88, dolu=4/5)
+[t=7161ms] C1, A kilidini birakti
+[t=7161ms] C7 -> A tamponuna uretti (deger=89, dolu=5/5)
+[t=7162ms] C7, A kilidini birakti
+[t=7161ms] C3, B kilidini aldi
+[t=7162ms] C3 <- B tamponundan tuketti (deger=90, dolu=2/5)
+[t=7162ms] C3, B kilidini birakti
+[t=7162ms] C3, A kilidini aldi
+[t=7163ms] C1, B kilidini aldi
+[t=7163ms] C1 -> B tamponuna uretti (deger=88, dolu=3/5)
+[t=7163ms] C1, B kilidini birakti
+[t=7172ms] C7, B kilidini aldi
+[t=7172ms] C7 <- B tamponundan tuketti (deger=93, dolu=2/5)
+[t=7174ms] C7, B kilidini birakti
+[t=7173ms] C1, A kilidini aldi
+[t=7174ms] C1 <- A tamponundan tuketti (deger=94, dolu=4/5)
+[t=7174ms] C1, A kilidini birakti
+[t=7174ms] C1, B kilidini aldi
+[t=7175ms] C1 -> B tamponuna uretti (deger=94, dolu=3/5)
+[t=7175ms] C1, B kilidini birakti
+[t=7175ms] P2 -> A tamponuna oge uretildi (deger=97, dolu=5/5)
+[t=7175ms] P2, A kilidini birakti
+[t=7175ms] C7, A kilidini aldi
+[t=7184ms] [DEADLOCK TESPIT] Dongusel bekleme! C3(bekliyor:A) -> C7(bekliyor:A) -> C3 (kurtarma: C7)
+[t=7185ms] C1, A kilidini aldi
+[t=7185ms] C1 <- A tamponundan tuketti (deger=87, dolu=4/5)
+[t=7185ms] C1, A kilidini birakti
+[t=7185ms] C1, B kilidini aldi
+[t=7185ms] C1 -> B tamponuna uretti (deger=87, dolu=4/5)
+[t=7186ms] C1, B kilidini birakti
+[t=7185ms] C3 -> A tamponuna uretti (deger=90, dolu=5/5)
+[t=7186ms] C3, A kilidini birakti
+[t=7196ms] C1, A kilidini aldi
+[t=7196ms] C1 <- A tamponundan tuketti (deger=96, dolu=4/5)
+[t=7196ms] C3, B kilidini aldi
+[t=7197ms] C3 <- B tamponundan tuketti (deger=91, dolu=3/5)
+[t=7197ms] C3, B kilidini birakti
+[t=7197ms] C1, A kilidini birakti
+[t=7197ms] C1, B kilidini aldi
+[t=7198ms] C1 -> B tamponuna uretti (deger=96, dolu=4/5)
+[t=7198ms] C1, B kilidini birakti
+[t=7197ms] C7 -> A tamponuna uretti (deger=93, dolu=5/5)
+[t=7198ms] C7, A kilidini birakti
+[t=7198ms] C3, A kilidini aldi
+[t=7208ms] C1, A kilidini aldi
+[t=7209ms] C1 <- A tamponundan tuketti (deger=95, dolu=4/5)
+[t=7209ms] C1, A kilidini birakti
+[t=7209ms] C3 -> A tamponuna uretti (deger=91, dolu=5/5)
+[t=7209ms] C3, A kilidini birakti
+[t=7208ms] C7, B kilidini aldi
+[t=7210ms] C7 <- B tamponundan tuketti (deger=88, dolu=3/5)
+[t=7210ms] C7, B kilidini birakti
+[t=7210ms] C7, A kilidini aldi
+[t=7210ms] C1, B kilidini aldi
+[t=7210ms] C1 -> B tamponuna uretti (deger=95, dolu=4/5)
+[t=7210ms] C1, B kilidini birakti
+[t=7220ms] C3, B kilidini aldi
+[t=7220ms] C3 <- B tamponundan tuketti (deger=94, dolu=3/5)
+[t=7220ms] C3, B kilidini birakti
+[t=7220ms] C3, A kilidini aldi
+[t=7220ms] C1, A kilidini aldi
+[t=7221ms] C1 <- A tamponundan tuketti (deger=89, dolu=4/5)
+[t=7221ms] C1, A kilidini birakti
+[t=7221ms] C1, B kilidini aldi
+[t=7221ms] C1 -> B tamponuna uretti (deger=89, dolu=4/5)
+[t=7221ms] C1, B kilidini birakti
+[t=7221ms] C7 -> A tamponuna uretti (deger=88, dolu=5/5)
+[t=7221ms] C7, A kilidini birakti
+[t=7231ms] C1, A kilidini aldi
+[t=7231ms] C1 <- A tamponundan tuketti (deger=97, dolu=4/5)
+[t=7232ms] C1, A kilidini birakti
+[t=7232ms] C7, B kilidini aldi
+[t=7232ms] C3 -> A tamponuna uretti (deger=94, dolu=5/5)
+[t=7232ms] C3, A kilidini birakti
+[t=7232ms] C7 <- B tamponundan tuketti (deger=87, dolu=3/5)
+[t=7232ms] C7, B kilidini birakti
+[t=7233ms] C7, A kilidini aldi
+[t=7233ms] C1, B kilidini aldi
+[t=7233ms] C1 -> B tamponuna uretti (deger=97, dolu=4/5)
+[t=7233ms] C1, B kilidini birakti
+[t=7240ms] P1, A kilidini aldi
+[t=7242ms] C3, B kilidini aldi
+[t=7243ms] C3 <- B tamponundan tuketti (deger=96, dolu=3/5)
+[t=7243ms] C3, B kilidini birakti
+[t=7243ms] C3, A kilidini aldi
+[t=7243ms] C1, A kilidini aldi
+[t=7243ms] C1 <- A tamponundan tuketti (deger=90, dolu=4/5)
+[t=7243ms] C1, A kilidini birakti
+[t=7244ms] C1, B kilidini aldi
+[t=7244ms] C1 -> B tamponuna uretti (deger=90, dolu=4/5)
+[t=7244ms] C1, B kilidini birakti
+[t=7244ms] C7 -> A tamponuna uretti (deger=87, dolu=5/5)
+[t=7244ms] C7, A kilidini birakti
+[t=7254ms] C1, A kilidini aldi
+[t=7254ms] C1 <- A tamponundan tuketti (deger=93, dolu=4/5)
+[t=7254ms] C1, A kilidini birakti
+[t=7254ms] C1, B kilidini aldi
+[t=7254ms] C1 -> B tamponuna uretti (deger=93, dolu=5/5)
+[t=7255ms] C1, B kilidini birakti
+[t=7255ms] P1 -> A tamponuna oge uretildi (deger=98, dolu=5/5)
+[t=7255ms] P1, A kilidini birakti
+[t=7255ms] C7, B kilidini aldi
+[t=7255ms] C7 <- B tamponundan tuketti (deger=95, dolu=4/5)
+[t=7255ms] C7, B kilidini birakti
+[t=7255ms] C7, A kilidini aldi
+[t=7265ms] C1, A kilidini aldi
+[t=7265ms] C1 <- A tamponundan tuketti (deger=91, dolu=4/5)
+[t=7265ms] C1, A kilidini birakti
+[t=7265ms] C1, B kilidini aldi
+[t=7265ms] C1 -> B tamponuna uretti (deger=91, dolu=5/5)
+[t=7267ms] C1, B kilidini birakti
+[t=7265ms] C3 -> A tamponuna uretti (deger=96, dolu=5/5)
+[t=7267ms] C3, A kilidini birakti
+[t=7275ms] P2, A kilidini aldi
+[t=7277ms] C1, A kilidini aldi
+[t=7277ms] C1 <- A tamponundan tuketti (deger=88, dolu=4/5)
+[t=7277ms] C3, B kilidini aldi
+[t=7278ms] C3 <- B tamponundan tuketti (deger=89, dolu=4/5)
+[t=7278ms] C3, B kilidini birakti
+[t=7277ms] C1, A kilidini birakti
+[t=7278ms] C1, B kilidini aldi
+[t=7278ms] C1 -> B tamponuna uretti (deger=88, dolu=5/5)
+[t=7278ms] C1, B kilidini birakti
+[t=7278ms] C7 -> A tamponuna uretti (deger=95, dolu=5/5)
+[t=7278ms] C7, A kilidini birakti
+[t=7279ms] C3, A kilidini aldi
+[t=7285ms] [DEADLOCK TESPIT] Dongusel bekleme! P2(bekliyor:A) -> C3(bekliyor:A) -> P2 (kurtarma: C3)
+[t=7289ms] C1, A kilidini aldi
+[t=7289ms] C1 <- A tamponundan tuketti (deger=94, dolu=4/5)
+[t=7289ms] C1, A kilidini birakti
+[t=7289ms] C7, B kilidini aldi
+[t=7290ms] C7 <- B tamponundan tuketti (deger=97, dolu=4/5)
+[t=7290ms] C7, B kilidini birakti
+[t=7290ms] Donusturucu C7 sonlandi (tuketilen=24, uretilen=23)
+[t=7289ms] P2 -> A tamponuna oge uretildi (deger=99, dolu=5/5)
+[t=7290ms] P2, A kilidini birakti
+[t=7291ms] C1, B kilidini aldi
+[t=7291ms] C1 -> B tamponuna uretti (deger=94, dolu=5/5)
+[t=7291ms] C1, B kilidini birakti
+[t=7301ms] C1, A kilidini aldi
+[t=7301ms] C1 <- A tamponundan tuketti (deger=87, dolu=4/5)
+[t=7301ms] C1, A kilidini birakti
+[t=7301ms] C1, B kilidini aldi
+[t=7301ms] C3 -> A tamponuna uretti (deger=89, dolu=5/5)
+[t=7302ms] C3, A kilidini birakti
+[t=7312ms] C3, B kilidini aldi
+[t=7312ms] C3 <- B tamponundan tuketti (deger=90, dolu=4/5)
+[t=7313ms] C3, B kilidini birakti
+[t=7313ms] C3, A kilidini aldi
+[t=7313ms] C1 -> B tamponuna uretti (deger=87, dolu=5/5)
+[t=7313ms] C1, B kilidini birakti
+[t=7324ms] C1, A kilidini aldi
+[t=7324ms] C1 <- A tamponundan tuketti (deger=98, dolu=4/5)
+[t=7324ms] C1, A kilidini birakti
+[t=7324ms] C1, B kilidini aldi
+[t=7324ms] C3 -> A tamponuna uretti (deger=90, dolu=5/5)
+[t=7324ms] C3, A kilidini birakti
+[t=7334ms] C3, B kilidini aldi
+[t=7334ms] C3 <- B tamponundan tuketti (deger=93, dolu=4/5)
+[t=7334ms] C3, B kilidini birakti
+[t=7335ms] C3, A kilidini aldi
+[t=7335ms] C1 -> B tamponuna uretti (deger=98, dolu=5/5)
+[t=7335ms] C1, B kilidini birakti
+[t=7345ms] C1, A kilidini aldi
+[t=7345ms] C1 <- A tamponundan tuketti (deger=96, dolu=4/5)
+[t=7345ms] C1, A kilidini birakti
+[t=7345ms] C1, B kilidini aldi
+[t=7345ms] C3 -> A tamponuna uretti (deger=93, dolu=5/5)
+[t=7345ms] C3, A kilidini birakti
+[t=7355ms] P1, A kilidini aldi
+[t=7356ms] C3, B kilidini aldi
+[t=7356ms] C3 <- B tamponundan tuketti (deger=91, dolu=4/5)
+[t=7356ms] C3, B kilidini birakti
+[t=7356ms] C3, A kilidini aldi
+[t=7356ms] C1 -> B tamponuna uretti (deger=96, dolu=5/5)
+[t=7356ms] C1, B kilidini birakti
+[t=7367ms] C1, A kilidini aldi
+[t=7367ms] C1 <- A tamponundan tuketti (deger=95, dolu=4/5)
+[t=7367ms] C1, A kilidini birakti
+[t=7367ms] C1, B kilidini aldi
+[t=7367ms] P1 -> A tamponuna oge uretildi (deger=100, dolu=5/5)
+[t=7367ms] P1, A kilidini birakti
+[t=7385ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=7391ms] P2, A kilidini aldi
+[t=7467ms] P1, A kilidini aldi
+[t=7486ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=7586ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=7687ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=7787ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=7888ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=7888ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=7988ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=8089ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=8189ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=8290ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=8393ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=8393ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=8393ms] [BLOKE UYARISI] P2, A kaynagi icin 1002 ms'dir bekliyor
+[t=8393ms] [BLOKE UYARISI] C1, B kaynagi icin 1026 ms'dir bekliyor
+[t=8393ms] [BLOKE UYARISI] C3, A kaynagi icin 1037 ms'dir bekliyor
+[t=8493ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=8493ms] [BLOKE UYARISI] P1, A kaynagi icin 1025 ms'dir bekliyor
+[t=8594ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=8694ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=8795ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=8895ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=8895ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=8996ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=9096ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=9197ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=9297ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=9398ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=9398ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=9498ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=9599ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=9699ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=9800ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=9900ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=9900ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=10000ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=10101ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=10201ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=10302ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=10402ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=10403ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=10503ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=10604ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=10704ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=10804ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=10905ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=10905ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=11005ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=11106ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=11207ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=11307ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=11408ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=11408ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=11508ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=11608ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=11712ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=11812ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=11913ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=11913ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=12013ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=12114ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=12214ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=12315ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=12415ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=12415ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=12516ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=12616ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=12717ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=12817ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=12918ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=12918ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=13018ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=13119ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=13219ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=13320ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=13420ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=13420ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=13521ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=13621ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=13722ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=13822ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=13923ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=13923ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=14023ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=14124ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=14224ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=14325ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=14425ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=14425ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=14526ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=14626ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=14727ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=14827ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=14928ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=14928ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=15028ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=15129ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=15232ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=15332ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=15433ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=15433ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=15533ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=15634ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=15735ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=15835ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=15936ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=15936ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=16036ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=16136ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=16237ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=16337ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=16438ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=16438ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=16538ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=16639ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=16739ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=16840ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=16940ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=16941ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=17041ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=17141ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=17242ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=17342ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=17443ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=17443ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=17543ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=17643ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=17744ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=17844ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=17945ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=17945ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=18045ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=18146ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=18246ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=18347ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=18447ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=18448ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=18548ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=18648ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=18752ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=18852ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=18953ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=18953ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=19053ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=19154ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=19254ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=19355ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=19455ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=19455ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=19556ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=19656ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=19757ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=19857ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=19958ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=19958ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=20058ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=20159ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=20259ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=20360ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=20460ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=20460ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=20561ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=20661ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=20762ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=20862ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=20963ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=20963ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=21063ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=21164ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=21264ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=21365ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=21465ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=21465ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=21566ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=21666ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=21767ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=21867ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=21968ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=21969ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=22069ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=22169ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=22270ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=22373ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=22473ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=22473ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=22574ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=22674ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=22775ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=22875ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=22976ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=22976ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=23076ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=23177ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=23277ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=23378ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=23478ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=23478ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=23579ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=23679ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=23780ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=23880ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=23981ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=23981ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=24081ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=24182ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=24283ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=24383ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=24484ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=24484ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=24584ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=24685ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=24785ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=24886ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=24986ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=24986ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=25087ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=25187ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=25288ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=25388ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=25488ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=25489ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=25589ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=25689ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=25790ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=25893ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=25993ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=25994ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=26094ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=26195ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=26295ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=26396ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=26496ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=26496ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=26597ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=26697ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=26798ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=26898ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=26999ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=26999ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=27099ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=27200ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=27300ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=27400ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=27501ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=27501ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=27601ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=27702ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=27802ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=27903ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=28003ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=28003ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=28104ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=28204ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=28305ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=28405ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=28505ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=28505ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=28606ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=28706ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=28806ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=28907ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=29007ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=29007ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=29108ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=29208ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=29309ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=29412ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=29512ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=29512ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=29613ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=29713ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=29814ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=29914ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=30015ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=30015ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=30115ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=30216ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=30316ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=30416ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=30517ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=30517ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=30617ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=30718ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=30818ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=30919ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=31019ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=31020ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=31120ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=31221ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=31321ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=31421ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=31522ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=31522ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=31622ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=31723ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=31823ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=31924ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=32024ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=32024ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=32125ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=32225ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=32326ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=32426ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=32527ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=32527ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=32627ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=32728ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=32828ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=32929ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=33032ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=33032ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=33132ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=33233ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=33333ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=33434ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=33534ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=33535ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=33635ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=33736ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=33836ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=33936ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=34037ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=34037ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=34137ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=34238ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=34339ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=34439ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=34540ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=34540ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=34640ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=34741ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=34841ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=34942ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=35042ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=35042ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=35143ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=35243ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=35344ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=35444ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=35545ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=35545ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=35645ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=35746ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=35846ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=35947ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=36047ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=36047ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=36148ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=36248ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=36349ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=36449ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=36552ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=36552ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=36653ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=36753ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=36854ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=36954ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=37055ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=37055ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=37155ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=37256ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=37356ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=37457ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=37557ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=37557ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=37658ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=37758ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=37859ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=37959ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=38060ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=38060ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=38160ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=38261ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=38361ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=38462ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=38562ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=38562ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=38663ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=38763ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=38864ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=38964ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=39065ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=39065ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=39165ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=39265ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=39366ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=39467ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=39567ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=39567ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=39668ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=39768ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=39869ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=39969ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=40072ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=40073ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=40173ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=40273ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=40374ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=40475ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=40575ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=40575ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=40676ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=40776ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=40877ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=40977ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=41077ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=41077ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=41178ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=41278ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=41379ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=41479ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=41580ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=41580ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=41680ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=41781ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=41881ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=41982ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=42082ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=42083ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=42183ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=42283ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=42384ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=42484ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=42585ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=42585ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=42685ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=42786ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=42886ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=42987ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=43087ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=43088ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=43188ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=43288ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=43389ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=43489ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=43590ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=43593ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=43693ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=43793ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=43894ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=43995ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=44095ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=44095ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=44196ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=44296ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=44397ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=44497ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=44598ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=44598ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=44698ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=44799ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=44899ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=45000ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=45100ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=45100ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=45201ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=45301ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=45402ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=45502ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=45603ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=45603ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=45703ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=45804ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=45904ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=46005ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=46105ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=46106ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=46206ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=46307ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=46407ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=46508ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=46608ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=46608ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=46709ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=46809ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=46910ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=47010ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=47111ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=47113ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=47214ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=47315ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=47415ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=47516ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=47616ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=47616ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=47717ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=47817ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=47917ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=48018ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=48119ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=48119ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=48219ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=48320ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=48420ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=48521ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=48621ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=48621ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=48722ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=48822ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=48923ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=49023ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=49124ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=49124ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=49224ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=49325ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=49425ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=49526ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=49626ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=49626ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=49727ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=49827ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=49928ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=50028ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=50129ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=50129ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=50229ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=50330ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=50430ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=50531ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=50631ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=50631ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=50734ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=50835ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=50935ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=51036ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=51136ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=51136ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=51237ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=51337ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=51438ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=51538ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=51639ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=51639ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=51739ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=51839ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=51940ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=52040ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=52141ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=52141ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=52242ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=52342ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=52443ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=52543ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=52644ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=52644ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=52744ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=52845ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=52945ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=53046ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=53146ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=53146ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=53247ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=53347ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=53448ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=53548ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=53648ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=53649ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=53749ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=53849ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=53950ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=54051ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=54151ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=54151ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=54254ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=54355ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=54455ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=54556ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=54656ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=54656ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=54757ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=54857ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=54958ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=55058ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=55159ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=55159ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=55259ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=55360ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=55460ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=55560ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=55661ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=55661ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=55761ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=55862ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=55962ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=56062ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=56163ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=56163ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=56263ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=56363ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=56464ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=56564ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=56664ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=56664ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=56764ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=56865ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=56965ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=57065ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=57166ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=57166ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=57266ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=57366ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=57466ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=57567ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=57667ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=57667ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=57768ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=57869ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=57969ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=58070ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=58170ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=58170ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=58270ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=58370ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=58471ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=58571ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=58672ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=58672ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=58772ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=58873ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=58973ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=59073ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=59174ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=59174ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=59274ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=59375ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=59475ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=59575ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=59676ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=59676ms] [DEADLOCK TESPIT - DONGUSEL TAMPON] C1(A->B) <-> C3(B->A)
+[t=59776ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=59877ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=59978ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=60078ms] [DEADLOCK TESPIT] Dongusel bekleme! P1(bekliyor:A) -> P2(bekliyor:A) -> P1 (kurtarma: P2)
+[t=60097ms] Calisma suresi doldu, thread'ler kapatiliyor...
+[t=60097ms] P1, A kilidini birakti
+[t=60097ms] C1, B kilidini birakti
+[t=60097ms] C3, A kilidini birakti
+[t=60098ms] Donusturucu C3 sonlandi (tuketilen=34, uretilen=33)
+[t=60098ms] P2, A kilidini birakti
+[t=60098ms] Uretici P2 sonlandi (uretilen=49)
+[t=60097ms] Uretici P1 sonlandi (uretilen=51)
+[t=60098ms] Donusturucu C1 sonlandi (tuketilen=109, uretilen=108)
+[t=60179ms] Deadlock izleme thread'i sonlandi
+[t=60179ms] Simulasyon duzgun sekilde sonlandi.
+
+----------------------------------------
+SIMULASYON OZETI:
+Config dosyasi              : configs/deney5.cfg
+Toplam gecen sure           : 60.18 saniye
+Toplam uretilen oge         : 384
+Toplam tuketilen oge        : 374
+Verim (Throughput)          : 12.60 islem/sn
+  Uretim verimi             : 6.38 oge/sn
+  Tuketim verimi            : 6.21 oge/sn
+Ortalama bekleme suresi     : 746.33 ms (olay: 372)
+Toplam bloke olma suresi    : 272967 ms (olay: 329)
+Ortalama bloke olma suresi  : 829.69 ms
+Tespit edilen deadlock      : 678 (mutex: 573, dongusel tampon: 105)
+Deadlock sikligi            : 11.266 /sn (675.98 /dk)
+Deadlock kurtarma sayisi    : 0
+Uzun sureli bloke uyarisi   : 16
+----------------------------------------
+Tampon A   (boyut=5) -> uretilen=238, tuketilen=233, kalan=5
+Tampon B   (boyut=5) -> uretilen=146, tuketilen=141, kalan=5
+----------------------------------------
+
